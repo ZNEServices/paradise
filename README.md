@@ -1,10 +1,9 @@
-huge dump of various discord nuke and raid bots, aswell as miscellanious and everything i had laying around
+# Welcome to SkidParadise
+Welp. Here it is, the largest discord raider and nuker bots, each folder has a readme
 
-big thanks to bg8p. on discord for recovering most of these. without him the repo would have looked empty
-
-
-partners:
-https://discord.gg/xAeKGTD8Et (767)
-https://discord.gg/CJbutwC3Qv (aerith)
-
-all bots in this repo are trash go use aerith hehe 
+### The Repository Contains
+> Original https://rynzen.qzz.io source code by @MINEOGO
+> Original 767 / Slimegang source code
+> Original https://fluc.lol source code archive
+>
+> 
