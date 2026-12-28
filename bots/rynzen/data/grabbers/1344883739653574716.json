@@ -1,0 +1,15 @@
+{
+  "grabbers": [
+    {
+      "id": "mineogo",
+      "redirectUrl": "https://discord.com",
+      "logs": [],
+      "created": "2026-04-02T23:16:21.390Z"
+    },
+    {
+      "id": "test",
+      "logs": [],
+      "redirectUrl": "https://discord.gg/fiym"
+    }
+  ]
+}

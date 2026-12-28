@@ -1,0 +1,117 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>502 - Connection Lost</title>
+    <style>
+        body {
+            background-color: #000;
+            color: #ffcc00;
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            height: 100vh;
+            margin: 0;
+            overflow: hidden;
+            text-align: center;
+        }
+        .container {
+            border-left: 5px solid #ffcc00;
+            padding: 2rem 4rem;
+            background: rgba(255, 204, 0, 0.03);
+            position: relative;
+        }
+        h1 {
+            font-size: 6rem;
+            margin: 0;
+            line-height: 1;
+            font-weight: 900;
+            text-shadow: 3px 3px 0px #332900;
+        }
+        .status-box {
+            background: #ffcc00;
+            color: #000;
+            font-weight: bold;
+            padding: 4px 12px;
+            display: inline-block;
+            margin-bottom: 1rem;
+            font-size: 0.9rem;
+        }
+        p {
+            font-size: 1.2rem;
+            letter-spacing: 0.5px;
+            margin: 10px 0;
+        }
+        .chat-ref {
+            color: #fff;
+            background: #222;
+            padding: 2px 8px;
+            border-radius: 4px;
+        }
+        .loader-bar {
+            position: absolute;
+            bottom: 0;
+            left: 0;
+            height: 3px;
+            background: #ffcc00;
+            width: 0%;
+            transition: width 5s linear;
+        }
+        .spinner {
+            display: inline-block;
+            width: 12px;
+            height: 12px;
+            border: 2px solid #ffcc00;
+            border-radius: 50%;
+            border-top-color: transparent;
+            animation: spin 0.8s linear infinite;
+            margin-left: 10px;
+        }
+        @keyframes spin {
+            to { transform: rotate(360deg); }
+        }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <div class="status-box">SYSTEM OFFLINE</div>
+        <h1>502</h1>
+        <p>this rynzen server is currently down</p>
+        <p>try again later or <span class="chat-ref">ping mineogo in chat</span> ok</p>
+        <p style="font-size: 0.8rem; opacity: 0.7; margin-top: 2rem;">
+            AUTORETRY IN PROGRESS <span class="spinner"></span>
+        </p>
+        <div class="loader-bar" id="progress"></div>
+    </div>
+
+    <script>
+        function attemptReconnection() {
+            const bar = document.getElementById('progress');
+            bar.style.transition = 'none';
+            bar.style.width = '0%';
+            
+            setTimeout(() => {
+                bar.style.transition = 'width 5s linear';
+                bar.style.width = '100%';
+            }, 50);
+
+            setTimeout(() => {
+                fetch(window.location.href, { mode: 'no-cors', cache: 'no-store' })
+                    .then(response => {
+                        if (response.status !== 502 && response.status !== 0) {
+                            window.location.reload();
+                        } else {
+                            attemptReconnection();
+                        }
+                    })
+                    .catch(() => {
+                        attemptReconnection();
+                    });
+            }, 5000);
+        }
+        attemptReconnection();
+    </script>
+</body>
+</html>

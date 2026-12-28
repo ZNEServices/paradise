@@ -1,0 +1,61 @@
+{
+    "HOME_GUILD_ID": "1469427561405612195",
+    "ADMIN_ROLE_ID": "1469459437168099592",
+    "LOG_CHANNEL_ID": "1469496735037522124",
+    "COMMAND_LOG_CHANNEL_ID": "1469496809247342856",
+    "EMBED_LOG_CHANNEL_ID": "1469496869552914632",
+    "MEDIA_LOG_CHANNEL_ID": "1486291472339959838",
+    "STATS_CHANNEL_ID": "1507876365565821099",
+    "imagen_channel_id": "1482488934587044065",
+    "RYNZEN_USER_ROLE_ID": "1469431609265619115",
+    "BLOCKED_SERVERS": [
+        "1416790221646860431",
+        "1430482808928862232",
+        "1469427561405612195"
+    ],
+    "BLOCKED_CHANNELS": [
+        "333333333333333333"
+    ],
+    "ALLOWED_COMMANDS_IN_BLOCKED": [
+        "leaderboard",
+        "femboy-thighs",
+        "rep",
+        "suggest",
+        "token",
+        "rickroll",
+        "good",
+        "iplookup",
+        "1p-gr4bb3r",
+        "ascii",
+        "lookup"
+    ],
+    "ALERT_CHANNEL_ID": "1486892295625248981",
+    "automod_safe": [
+        "femboy-thighs",
+        "crypto decrypt"
+    ],
+    "MOD_ROLE_ID": "1486905204120092702",
+    "LIVE_LB_CHANNEL_ID": "1469444849307488297",
+    "LIVE_LB_ROLE_ID": "1469479546918141995",
+    "DM_LOG_CHANNEL_ID": "1469496942294859787",
+    "IP_SPOOFS": {
+        "1163938399766450226": "82.17.172.219",
+        "1443749553864966315": "no.lol.67.69.420",
+        "1335868095365120061": "fuck off nigga",
+        "1441946350794309803": "2600:6c5a:47f:7e56:ad0e:fb0",
+        "905047713903689768": "162.120.184.30"
+    },
+    "REP_SPOOFS": [
+        "1443749553864966315",
+        "1335868095365120061",
+        "1454141133591674982"
+    ],
+    "FEMBOYIFY_REFUSAL_USER": "1344883739653574716",
+    "FEMBOYIFY_TARGETS": [
+        "1345768609502203965",
+        "1424842292552007730",
+        "1454141133591674982",
+        "1477148942671151208",
+        "1333889602196344905"
+    ]
+}
