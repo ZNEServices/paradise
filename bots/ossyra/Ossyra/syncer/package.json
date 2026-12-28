@@ -1,0 +1,17 @@
+{
+  "name": "ossyra-ban-syncer",
+  "version": "1.0.0",
+  "description": "Discord bot that syncs bans across Ossyra, Rynzen, and Dnez servers",
+  "main": "bot.js",
+  "scripts": {
+    "start": "node bot.js",
+    "dev": "node bot.js"
+  },
+  "keywords": ["discord", "bot", "ban"],
+  "author": "",
+  "license": "ISC",
+  "dependencies": {
+    "discord.js": "^14.13.0",
+    "dotenv": "^16.3.1"
+  }
+}

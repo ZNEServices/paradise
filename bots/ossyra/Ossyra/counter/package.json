@@ -1,0 +1,18 @@
+{
+  "name": "ossyra-counting-bot",
+  "version": "1.0.0",
+  "description": "Production-ready counting bot for Ossyra Raiding Inc.",
+  "main": "index.js",
+  "scripts": {
+    "start": "node index.js",
+    "deploy": "node deploy-commands.js"
+  },
+  "dependencies": {
+    "discord.js": "^14.14.1",
+    "mathjs": "^12.4.0",
+    "fs": "^0.0.1-security"
+  },
+  "engines": {
+    "node": ">=16.9.0"
+  }
+}

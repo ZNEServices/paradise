@@ -1,0 +1,24 @@
+{
+  "name": "ossyra-esp-bot",
+  "version": "1.0.0",
+  "description": "Ossyra Email Spammer Bot - Node.js Edition",
+  "main": "index.js",
+  "type": "module",
+  "scripts": {
+    "start": "node index.js",
+    "dev": "node index.js"
+  },
+  "keywords": [
+    "discord",
+    "bot",
+    "email",
+    "spam"
+  ],
+  "author": "Ossyra",
+  "license": "MIT",
+  "dependencies": {
+    "discord.js": "^14.14.0",
+    "dotenv": "^16.3.1",
+    "nodemailer": "^6.9.7"
+  }
+}

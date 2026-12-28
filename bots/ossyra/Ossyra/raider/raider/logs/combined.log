@@ -1,0 +1,538 @@
+{"level":"info","message":"Logging in with bot token...","service":"ossyra-bot","timestamp":"2026-04-30 11:05:07"}
+{"level":"info","message":"Bot logged in as Ossyra Raiding Inc.™#6791","service":"ossyra-bot","timestamp":"2026-04-30 11:05:08"}
+{"level":"info","message":"Logging in with bot token...","service":"ossyra-bot","timestamp":"2026-04-30 11:05:12"}
+{"level":"info","message":"Bot logged in as Ossyra Raiding Inc.™#6791","service":"ossyra-bot","timestamp":"2026-04-30 11:05:13"}
+{"level":"info","message":"Logging in with bot token...","service":"ossyra-bot","timestamp":"2026-04-30 11:06:52"}
+{"level":"info","message":"Bot logged in as Ossyra Raiding Inc.™#6791","service":"ossyra-bot","timestamp":"2026-04-30 11:06:53"}
+{"level":"info","message":"Loaded blacklist with 16 users","service":"ossyra-bot","timestamp":"2026-04-30 11:06:53"}
+{"level":"info","message":"Maintenance mode: DISABLED","service":"ossyra-bot","timestamp":"2026-04-30 11:06:53"}
+{"level":"info","message":"Loading cogs...","service":"ossyra-bot","timestamp":"2026-04-30 11:06:53"}
+{"level":"info","message":"Found 12 cog files","service":"ossyra-bot","timestamp":"2026-04-30 11:06:53"}
+{"level":"info","message":"Loading cog: utils.js...","service":"ossyra-bot","timestamp":"2026-04-30 11:06:53"}
+{"level":"info","message":"Loaded cog: utils","service":"ossyra-bot","timestamp":"2026-04-30 11:06:53"}
+{"level":"info","message":"Loading cog: menu.js...","service":"ossyra-bot","timestamp":"2026-04-30 11:06:53"}
+{"level":"info","message":"Loaded cog: menu","service":"ossyra-bot","timestamp":"2026-04-30 11:06:53"}
+{"level":"info","message":"Loading cog: fun.js...","service":"ossyra-bot","timestamp":"2026-04-30 11:06:53"}
+{"level":"info","message":"Loaded cog: fun","service":"ossyra-bot","timestamp":"2026-04-30 11:06:53"}
+{"level":"info","message":"Loading cog: admin.js...","service":"ossyra-bot","timestamp":"2026-04-30 11:06:53"}
+{"level":"info","message":"Loaded cog: admin","service":"ossyra-bot","timestamp":"2026-04-30 11:06:53"}
+{"level":"info","message":"Loading cog: interaction-raid.js...","service":"ossyra-bot","timestamp":"2026-04-30 11:06:53"}
+{"level":"info","message":"Loaded cog: interaction-raid","service":"ossyra-bot","timestamp":"2026-04-30 11:06:53"}
+{"level":"info","message":"Loading cog: a-poll-raid.js...","service":"ossyra-bot","timestamp":"2026-04-30 11:06:53"}
+{"level":"info","message":"Loaded cog: poll-raid-ossyra","service":"ossyra-bot","timestamp":"2026-04-30 11:06:53"}
+{"level":"info","message":"Loading cog: e.js...","service":"ossyra-bot","timestamp":"2026-04-30 11:06:53"}
+{"level":"info","message":"Loaded cog: raid","service":"ossyra-bot","timestamp":"2026-04-30 11:06:53"}
+{"level":"info","message":"Loading cog: funny.js...","service":"ossyra-bot","timestamp":"2026-04-30 11:06:53"}
+{"level":"info","message":"Loaded cog: funny","service":"ossyra-bot","timestamp":"2026-04-30 11:06:53"}
+{"level":"info","message":"Loading cog: ghostping.js...","service":"ossyra-bot","timestamp":"2026-04-30 11:06:53"}
+{"level":"info","message":"Loaded cog: ghostping","service":"ossyra-bot","timestamp":"2026-04-30 11:06:53"}
+{"level":"info","message":"Loading cog: info.js...","service":"ossyra-bot","timestamp":"2026-04-30 11:06:53"}
+{"level":"info","message":"Loaded cog: info","service":"ossyra-bot","timestamp":"2026-04-30 11:06:53"}
+{"level":"info","message":"Loading cog: ip.js...","service":"ossyra-bot","timestamp":"2026-04-30 11:06:53"}
+{"level":"info","message":"Loaded cog: iplookup","service":"ossyra-bot","timestamp":"2026-04-30 11:06:53"}
+{"level":"info","message":"Loading cog: useless.js...","service":"ossyra-bot","timestamp":"2026-04-30 11:06:53"}
+{"level":"info","message":"Loaded cog: math","service":"ossyra-bot","timestamp":"2026-04-30 11:06:53"}
+{"level":"info","message":"All cogs loaded. Total: 12","service":"ossyra-bot","timestamp":"2026-04-30 11:06:53"}
+{"level":"info","message":"Loading commands from cogs...","service":"ossyra-bot","timestamp":"2026-04-30 11:06:53"}
+{"level":"info","message":"Loaded command: a-menu (from menu)","service":"ossyra-bot","timestamp":"2026-04-30 11:06:53"}
+{"level":"info","message":"Loaded command: f-ip (from fun)","service":"ossyra-bot","timestamp":"2026-04-30 11:06:53"}
+{"level":"info","message":"Loaded command: f-hijack (from fun)","service":"ossyra-bot","timestamp":"2026-04-30 11:06:53"}
+{"level":"info","message":"Loaded command: f-femboyify (from fun)","service":"ossyra-bot","timestamp":"2026-04-30 11:06:53"}
+{"level":"info","message":"Loaded command: f-furryify (from fun)","service":"ossyra-bot","timestamp":"2026-04-30 11:06:53"}
+{"level":"info","message":"Loaded command: f-ban (from fun)","service":"ossyra-bot","timestamp":"2026-04-30 11:06:53"}
+{"level":"info","message":"Loaded command: f-kick (from fun)","service":"ossyra-bot","timestamp":"2026-04-30 11:06:53"}
+{"level":"info","message":"Loaded command: f-rep (from fun)","service":"ossyra-bot","timestamp":"2026-04-30 11:06:53"}
+{"level":"info","message":"Loaded command: m-idtotoken (from fun)","service":"ossyra-bot","timestamp":"2026-04-30 11:06:53"}
+{"level":"info","message":"Loaded command: m-send (from fun)","service":"ossyra-bot","timestamp":"2026-04-30 11:06:53"}
+{"level":"info","message":"Loaded command: a-blame (from fun)","service":"ossyra-bot","timestamp":"2026-04-30 11:06:53"}
+{"level":"info","message":"Loaded command: e-ad (from fun)","service":"ossyra-bot","timestamp":"2026-04-30 11:06:53"}
+{"level":"info","message":"Loaded command: h-bl (from admin)","service":"ossyra-bot","timestamp":"2026-04-30 11:06:53"}
+{"level":"info","message":"Loaded command: h-unbl (from admin)","service":"ossyra-bot","timestamp":"2026-04-30 11:06:53"}
+{"level":"info","message":"Loaded command: h-downtime (from admin)","service":"ossyra-bot","timestamp":"2026-04-30 11:06:53"}
+{"level":"info","message":"Loaded command: language (from admin)","service":"ossyra-bot","timestamp":"2026-04-30 11:06:53"}
+{"level":"info","message":"Loaded command: a-interaction-r4id (from interaction-raid)","service":"ossyra-bot","timestamp":"2026-04-30 11:06:53"}
+{"level":"info","message":"Loaded command: rb (from interaction-raid)","service":"ossyra-bot","timestamp":"2026-04-30 11:06:53"}
+{"level":"info","message":"Loaded command: a-custom-poll (from poll-raid-ossyra)","service":"ossyra-bot","timestamp":"2026-04-30 11:06:53"}
+{"level":"info","message":"Loaded command: a-poll-raid (from poll-raid-ossyra)","service":"ossyra-bot","timestamp":"2026-04-30 11:06:53"}
+{"level":"info","message":"Loaded command: a-r4id-check (from raid)","service":"ossyra-bot","timestamp":"2026-04-30 11:06:53"}
+{"level":"info","message":"Loaded command: f-bitches (from funny)","service":"ossyra-bot","timestamp":"2026-04-30 11:06:53"}
+{"level":"info","message":"Loaded command: f-femboy-meter (from funny)","service":"ossyra-bot","timestamp":"2026-04-30 11:06:53"}
+{"level":"info","message":"Loaded command: f-furry-meter (from funny)","service":"ossyra-bot","timestamp":"2026-04-30 11:06:53"}
+{"level":"info","message":"Loaded command: f-jewify (from funny)","service":"ossyra-bot","timestamp":"2026-04-30 11:06:53"}
+{"level":"info","message":"Loaded command: a-ghostping (from ghostping)","service":"ossyra-bot","timestamp":"2026-04-30 11:06:53"}
+{"level":"info","message":"Loaded command: i-info (from info)","service":"ossyra-bot","timestamp":"2026-04-30 11:06:53"}
+{"level":"info","message":"Loaded command: i-ip (from iplookup)","service":"ossyra-bot","timestamp":"2026-04-30 11:06:53"}
+{"level":"info","message":"Loaded command: m-calculator (from math)","service":"ossyra-bot","timestamp":"2026-04-30 11:06:53"}
+{"level":"info","message":"Total commands loaded: 29","service":"ossyra-bot","timestamp":"2026-04-30 11:06:53"}
+{"level":"info","message":"Registering commands with Discord...","service":"ossyra-bot","timestamp":"2026-04-30 11:06:53"}
+{"level":"info","message":"Successfully registered 29 commands!","service":"ossyra-bot","timestamp":"2026-04-30 11:06:53"}
+{"level":"info","message":"Executing command: h-downtime by arkoorsmth","service":"ossyra-bot","timestamp":"2026-04-30 11:07:37"}
+{"level":"info","message":"Executing command: a-interaction-r4id by arkoorsmth","service":"ossyra-bot","timestamp":"2026-04-30 11:07:44"}
+{"level":"info","message":"Executing command: a-interaction-r4id by arkoorsmth","service":"ossyra-bot","timestamp":"2026-04-30 11:08:26"}
+{"level":"info","message":"Logging in with bot token...","service":"ossyra-bot","timestamp":"2026-04-30 11:13:20"}
+{"level":"info","message":"Bot logged in as Ossyra Raiding Inc.™#6791","service":"ossyra-bot","timestamp":"2026-04-30 11:13:21"}
+{"level":"info","message":"Logging in with bot token...","service":"ossyra-bot","timestamp":"2026-04-30 11:13:30"}
+{"level":"info","message":"Bot logged in as Ossyra Raiding Inc.™#6791","service":"ossyra-bot","timestamp":"2026-04-30 11:13:31"}
+{"level":"info","message":"Loaded blacklist with 16 users","service":"ossyra-bot","timestamp":"2026-04-30 11:13:31"}
+{"level":"info","message":"Maintenance mode: ENABLED","service":"ossyra-bot","timestamp":"2026-04-30 11:13:31"}
+{"level":"info","message":"Loading cogs...","service":"ossyra-bot","timestamp":"2026-04-30 11:13:31"}
+{"level":"info","message":"Found 12 cog files","service":"ossyra-bot","timestamp":"2026-04-30 11:13:31"}
+{"level":"info","message":"Loading cog: utils.js...","service":"ossyra-bot","timestamp":"2026-04-30 11:13:31"}
+{"level":"info","message":"Loaded cog: utils","service":"ossyra-bot","timestamp":"2026-04-30 11:13:31"}
+{"level":"info","message":"Loading cog: menu.js...","service":"ossyra-bot","timestamp":"2026-04-30 11:13:31"}
+{"level":"info","message":"Loaded cog: menu","service":"ossyra-bot","timestamp":"2026-04-30 11:13:31"}
+{"level":"info","message":"Loading cog: fun.js...","service":"ossyra-bot","timestamp":"2026-04-30 11:13:31"}
+{"level":"info","message":"Loaded cog: fun","service":"ossyra-bot","timestamp":"2026-04-30 11:13:31"}
+{"level":"info","message":"Loading cog: admin.js...","service":"ossyra-bot","timestamp":"2026-04-30 11:13:31"}
+{"level":"info","message":"Loaded cog: admin","service":"ossyra-bot","timestamp":"2026-04-30 11:13:31"}
+{"level":"info","message":"Loading cog: interaction-raid.js...","service":"ossyra-bot","timestamp":"2026-04-30 11:13:31"}
+{"level":"info","message":"Loaded cog: interaction-raid","service":"ossyra-bot","timestamp":"2026-04-30 11:13:31"}
+{"level":"info","message":"Loading cog: a-poll-raid.js...","service":"ossyra-bot","timestamp":"2026-04-30 11:13:31"}
+{"level":"info","message":"Loaded cog: poll-raid-ossyra","service":"ossyra-bot","timestamp":"2026-04-30 11:13:31"}
+{"level":"info","message":"Loading cog: e.js...","service":"ossyra-bot","timestamp":"2026-04-30 11:13:31"}
+{"level":"info","message":"Loaded cog: raid","service":"ossyra-bot","timestamp":"2026-04-30 11:13:31"}
+{"level":"info","message":"Loading cog: funny.js...","service":"ossyra-bot","timestamp":"2026-04-30 11:13:31"}
+{"level":"info","message":"Loaded cog: funny","service":"ossyra-bot","timestamp":"2026-04-30 11:13:31"}
+{"level":"info","message":"Loading cog: ghostping.js...","service":"ossyra-bot","timestamp":"2026-04-30 11:13:31"}
+{"level":"info","message":"Loaded cog: ghostping","service":"ossyra-bot","timestamp":"2026-04-30 11:13:31"}
+{"level":"info","message":"Loading cog: info.js...","service":"ossyra-bot","timestamp":"2026-04-30 11:13:31"}
+{"level":"info","message":"Loaded cog: info","service":"ossyra-bot","timestamp":"2026-04-30 11:13:31"}
+{"level":"info","message":"Loading cog: ip.js...","service":"ossyra-bot","timestamp":"2026-04-30 11:13:31"}
+{"level":"info","message":"Loaded cog: iplookup","service":"ossyra-bot","timestamp":"2026-04-30 11:13:31"}
+{"level":"info","message":"Loading cog: useless.js...","service":"ossyra-bot","timestamp":"2026-04-30 11:13:31"}
+{"level":"info","message":"Loaded cog: math","service":"ossyra-bot","timestamp":"2026-04-30 11:13:31"}
+{"level":"info","message":"All cogs loaded. Total: 12","service":"ossyra-bot","timestamp":"2026-04-30 11:13:31"}
+{"level":"info","message":"Loading commands from cogs...","service":"ossyra-bot","timestamp":"2026-04-30 11:13:31"}
+{"level":"info","message":"Loaded command: a-menu (from menu)","service":"ossyra-bot","timestamp":"2026-04-30 11:13:31"}
+{"level":"info","message":"Loaded command: f-ip (from fun)","service":"ossyra-bot","timestamp":"2026-04-30 11:13:31"}
+{"level":"info","message":"Loaded command: f-hijack (from fun)","service":"ossyra-bot","timestamp":"2026-04-30 11:13:31"}
+{"level":"info","message":"Loaded command: f-femboyify (from fun)","service":"ossyra-bot","timestamp":"2026-04-30 11:13:31"}
+{"level":"info","message":"Loaded command: f-furryify (from fun)","service":"ossyra-bot","timestamp":"2026-04-30 11:13:31"}
+{"level":"info","message":"Loaded command: f-ban (from fun)","service":"ossyra-bot","timestamp":"2026-04-30 11:13:31"}
+{"level":"info","message":"Loaded command: f-kick (from fun)","service":"ossyra-bot","timestamp":"2026-04-30 11:13:31"}
+{"level":"info","message":"Loaded command: f-rep (from fun)","service":"ossyra-bot","timestamp":"2026-04-30 11:13:31"}
+{"level":"info","message":"Loaded command: m-idtotoken (from fun)","service":"ossyra-bot","timestamp":"2026-04-30 11:13:31"}
+{"level":"info","message":"Loaded command: m-send (from fun)","service":"ossyra-bot","timestamp":"2026-04-30 11:13:31"}
+{"level":"info","message":"Loaded command: a-blame (from fun)","service":"ossyra-bot","timestamp":"2026-04-30 11:13:31"}
+{"level":"info","message":"Loaded command: e-ad (from fun)","service":"ossyra-bot","timestamp":"2026-04-30 11:13:31"}
+{"level":"info","message":"Loaded command: h-bl (from admin)","service":"ossyra-bot","timestamp":"2026-04-30 11:13:31"}
+{"level":"info","message":"Loaded command: h-unbl (from admin)","service":"ossyra-bot","timestamp":"2026-04-30 11:13:31"}
+{"level":"info","message":"Loaded command: h-downtime (from admin)","service":"ossyra-bot","timestamp":"2026-04-30 11:13:31"}
+{"level":"info","message":"Loaded command: language (from admin)","service":"ossyra-bot","timestamp":"2026-04-30 11:13:31"}
+{"level":"info","message":"Loaded command: a-interaction-r4id (from interaction-raid)","service":"ossyra-bot","timestamp":"2026-04-30 11:13:31"}
+{"level":"info","message":"Loaded command: rb (from interaction-raid)","service":"ossyra-bot","timestamp":"2026-04-30 11:13:31"}
+{"level":"info","message":"Loaded command: a-custom-poll (from poll-raid-ossyra)","service":"ossyra-bot","timestamp":"2026-04-30 11:13:31"}
+{"level":"info","message":"Loaded command: a-poll-raid (from poll-raid-ossyra)","service":"ossyra-bot","timestamp":"2026-04-30 11:13:31"}
+{"level":"info","message":"Loaded command: a-r4id-check (from raid)","service":"ossyra-bot","timestamp":"2026-04-30 11:13:31"}
+{"level":"info","message":"Loaded command: f-bitches (from funny)","service":"ossyra-bot","timestamp":"2026-04-30 11:13:31"}
+{"level":"info","message":"Loaded command: f-femboy-meter (from funny)","service":"ossyra-bot","timestamp":"2026-04-30 11:13:31"}
+{"level":"info","message":"Loaded command: f-furry-meter (from funny)","service":"ossyra-bot","timestamp":"2026-04-30 11:13:31"}
+{"level":"info","message":"Loaded command: f-jewify (from funny)","service":"ossyra-bot","timestamp":"2026-04-30 11:13:31"}
+{"level":"info","message":"Loaded command: a-ghostping (from ghostping)","service":"ossyra-bot","timestamp":"2026-04-30 11:13:31"}
+{"level":"info","message":"Loaded command: i-info (from info)","service":"ossyra-bot","timestamp":"2026-04-30 11:13:31"}
+{"level":"info","message":"Loaded command: i-ip (from iplookup)","service":"ossyra-bot","timestamp":"2026-04-30 11:13:31"}
+{"level":"info","message":"Loaded command: m-calculator (from math)","service":"ossyra-bot","timestamp":"2026-04-30 11:13:31"}
+{"level":"info","message":"Total commands loaded: 29","service":"ossyra-bot","timestamp":"2026-04-30 11:13:31"}
+{"level":"info","message":"Registering commands with Discord...","service":"ossyra-bot","timestamp":"2026-04-30 11:13:31"}
+{"level":"info","message":"Successfully registered 29 commands!","service":"ossyra-bot","timestamp":"2026-04-30 11:13:31"}
+{"level":"info","message":"Executing command: h-downtime by arkoorsmth","service":"ossyra-bot","timestamp":"2026-04-30 11:16:18"}
+{"level":"info","message":"Logging in with bot token...","service":"ossyra-bot","timestamp":"2026-04-30 11:16:46"}
+{"level":"info","message":"Bot logged in as Ossyra Raiding Inc.™#6791","service":"ossyra-bot","timestamp":"2026-04-30 11:16:47"}
+{"level":"info","message":"Executing command: a-interaction-r4id by wapo0787","service":"ossyra-bot","timestamp":"2026-04-30 11:17:56"}
+{"level":"info","message":"Logging in with bot token...","service":"ossyra-bot","timestamp":"2026-04-30 11:18:10"}
+{"level":"info","message":"Bot logged in as Ossyra Raiding Inc.™#6791","service":"ossyra-bot","timestamp":"2026-04-30 11:18:11"}
+{"level":"info","message":"Loaded blacklist with 16 users","service":"ossyra-bot","timestamp":"2026-04-30 11:18:11"}
+{"level":"info","message":"Maintenance mode: DISABLED","service":"ossyra-bot","timestamp":"2026-04-30 11:18:11"}
+{"level":"info","message":"Loading cogs...","service":"ossyra-bot","timestamp":"2026-04-30 11:18:11"}
+{"level":"info","message":"Found 12 cog files","service":"ossyra-bot","timestamp":"2026-04-30 11:18:11"}
+{"level":"info","message":"Loading cog: utils.js...","service":"ossyra-bot","timestamp":"2026-04-30 11:18:11"}
+{"level":"info","message":"Loaded cog: utils","service":"ossyra-bot","timestamp":"2026-04-30 11:18:11"}
+{"level":"info","message":"Loading cog: menu.js...","service":"ossyra-bot","timestamp":"2026-04-30 11:18:11"}
+{"level":"info","message":"Loaded cog: menu","service":"ossyra-bot","timestamp":"2026-04-30 11:18:11"}
+{"level":"info","message":"Loading cog: fun.js...","service":"ossyra-bot","timestamp":"2026-04-30 11:18:11"}
+{"level":"info","message":"Loaded cog: fun","service":"ossyra-bot","timestamp":"2026-04-30 11:18:11"}
+{"level":"info","message":"Loading cog: admin.js...","service":"ossyra-bot","timestamp":"2026-04-30 11:18:11"}
+{"level":"info","message":"Loaded cog: admin","service":"ossyra-bot","timestamp":"2026-04-30 11:18:11"}
+{"level":"info","message":"Loading cog: interaction-raid.js...","service":"ossyra-bot","timestamp":"2026-04-30 11:18:11"}
+{"level":"info","message":"Loaded cog: interaction-raid","service":"ossyra-bot","timestamp":"2026-04-30 11:18:11"}
+{"level":"info","message":"Loading cog: a-poll-raid.js...","service":"ossyra-bot","timestamp":"2026-04-30 11:18:11"}
+{"level":"info","message":"Loaded cog: poll-raid-ossyra","service":"ossyra-bot","timestamp":"2026-04-30 11:18:11"}
+{"level":"info","message":"Loading cog: e.js...","service":"ossyra-bot","timestamp":"2026-04-30 11:18:11"}
+{"level":"info","message":"Loaded cog: raid","service":"ossyra-bot","timestamp":"2026-04-30 11:18:11"}
+{"level":"info","message":"Loading cog: funny.js...","service":"ossyra-bot","timestamp":"2026-04-30 11:18:11"}
+{"level":"info","message":"Loaded cog: funny","service":"ossyra-bot","timestamp":"2026-04-30 11:18:11"}
+{"level":"info","message":"Loading cog: ghostping.js...","service":"ossyra-bot","timestamp":"2026-04-30 11:18:11"}
+{"level":"info","message":"Loaded cog: ghostping","service":"ossyra-bot","timestamp":"2026-04-30 11:18:11"}
+{"level":"info","message":"Loading cog: info.js...","service":"ossyra-bot","timestamp":"2026-04-30 11:18:11"}
+{"level":"info","message":"Loaded cog: info","service":"ossyra-bot","timestamp":"2026-04-30 11:18:11"}
+{"level":"info","message":"Loading cog: ip.js...","service":"ossyra-bot","timestamp":"2026-04-30 11:18:11"}
+{"level":"info","message":"Loaded cog: iplookup","service":"ossyra-bot","timestamp":"2026-04-30 11:18:11"}
+{"level":"info","message":"Loading cog: useless.js...","service":"ossyra-bot","timestamp":"2026-04-30 11:18:11"}
+{"level":"info","message":"Loaded cog: math","service":"ossyra-bot","timestamp":"2026-04-30 11:18:11"}
+{"level":"info","message":"All cogs loaded. Total: 12","service":"ossyra-bot","timestamp":"2026-04-30 11:18:11"}
+{"level":"info","message":"Loading commands from cogs...","service":"ossyra-bot","timestamp":"2026-04-30 11:18:11"}
+{"level":"info","message":"Loaded command: a-menu (from menu)","service":"ossyra-bot","timestamp":"2026-04-30 11:18:11"}
+{"level":"info","message":"Loaded command: f-ip (from fun)","service":"ossyra-bot","timestamp":"2026-04-30 11:18:11"}
+{"level":"info","message":"Loaded command: f-hijack (from fun)","service":"ossyra-bot","timestamp":"2026-04-30 11:18:11"}
+{"level":"info","message":"Loaded command: f-femboyify (from fun)","service":"ossyra-bot","timestamp":"2026-04-30 11:18:11"}
+{"level":"info","message":"Loaded command: f-furryify (from fun)","service":"ossyra-bot","timestamp":"2026-04-30 11:18:11"}
+{"level":"info","message":"Loaded command: f-ban (from fun)","service":"ossyra-bot","timestamp":"2026-04-30 11:18:11"}
+{"level":"info","message":"Loaded command: f-kick (from fun)","service":"ossyra-bot","timestamp":"2026-04-30 11:18:11"}
+{"level":"info","message":"Loaded command: f-rep (from fun)","service":"ossyra-bot","timestamp":"2026-04-30 11:18:11"}
+{"level":"info","message":"Loaded command: m-idtotoken (from fun)","service":"ossyra-bot","timestamp":"2026-04-30 11:18:11"}
+{"level":"info","message":"Loaded command: m-send (from fun)","service":"ossyra-bot","timestamp":"2026-04-30 11:18:11"}
+{"level":"info","message":"Loaded command: a-blame (from fun)","service":"ossyra-bot","timestamp":"2026-04-30 11:18:11"}
+{"level":"info","message":"Loaded command: e-ad (from fun)","service":"ossyra-bot","timestamp":"2026-04-30 11:18:11"}
+{"level":"info","message":"Loaded command: h-bl (from admin)","service":"ossyra-bot","timestamp":"2026-04-30 11:18:11"}
+{"level":"info","message":"Loaded command: h-unbl (from admin)","service":"ossyra-bot","timestamp":"2026-04-30 11:18:11"}
+{"level":"info","message":"Loaded command: h-downtime (from admin)","service":"ossyra-bot","timestamp":"2026-04-30 11:18:11"}
+{"level":"info","message":"Loaded command: language (from admin)","service":"ossyra-bot","timestamp":"2026-04-30 11:18:11"}
+{"level":"info","message":"Loaded command: a-interaction-r4id (from interaction-raid)","service":"ossyra-bot","timestamp":"2026-04-30 11:18:11"}
+{"level":"info","message":"Loaded command: rb (from interaction-raid)","service":"ossyra-bot","timestamp":"2026-04-30 11:18:11"}
+{"level":"info","message":"Loaded command: a-custom-poll (from poll-raid-ossyra)","service":"ossyra-bot","timestamp":"2026-04-30 11:18:11"}
+{"level":"info","message":"Loaded command: a-poll-raid (from poll-raid-ossyra)","service":"ossyra-bot","timestamp":"2026-04-30 11:18:11"}
+{"level":"info","message":"Loaded command: a-r4id-check (from raid)","service":"ossyra-bot","timestamp":"2026-04-30 11:18:11"}
+{"level":"info","message":"Loaded command: f-bitches (from funny)","service":"ossyra-bot","timestamp":"2026-04-30 11:18:11"}
+{"level":"info","message":"Loaded command: f-femboy-meter (from funny)","service":"ossyra-bot","timestamp":"2026-04-30 11:18:11"}
+{"level":"info","message":"Loaded command: f-furry-meter (from funny)","service":"ossyra-bot","timestamp":"2026-04-30 11:18:11"}
+{"level":"info","message":"Loaded command: f-jewify (from funny)","service":"ossyra-bot","timestamp":"2026-04-30 11:18:11"}
+{"level":"info","message":"Loaded command: a-ghostping (from ghostping)","service":"ossyra-bot","timestamp":"2026-04-30 11:18:11"}
+{"level":"info","message":"Loaded command: i-info (from info)","service":"ossyra-bot","timestamp":"2026-04-30 11:18:11"}
+{"level":"info","message":"Loaded command: i-ip (from iplookup)","service":"ossyra-bot","timestamp":"2026-04-30 11:18:11"}
+{"level":"info","message":"Loaded command: m-calculator (from math)","service":"ossyra-bot","timestamp":"2026-04-30 11:18:11"}
+{"level":"info","message":"Total commands loaded: 29","service":"ossyra-bot","timestamp":"2026-04-30 11:18:11"}
+{"level":"info","message":"Registering commands with Discord...","service":"ossyra-bot","timestamp":"2026-04-30 11:18:11"}
+{"level":"info","message":"Successfully registered 29 commands!","service":"ossyra-bot","timestamp":"2026-04-30 11:18:11"}
+{"level":"info","message":"Logging in with bot token...","service":"ossyra-bot","timestamp":"2026-04-30 11:18:23"}
+{"level":"info","message":"Bot logged in as Ossyra Raiding Inc.™#6791","service":"ossyra-bot","timestamp":"2026-04-30 11:18:24"}
+{"level":"info","message":"Loaded blacklist with 16 users","service":"ossyra-bot","timestamp":"2026-04-30 11:18:24"}
+{"level":"info","message":"Maintenance mode: DISABLED","service":"ossyra-bot","timestamp":"2026-04-30 11:18:24"}
+{"level":"info","message":"Loading cogs...","service":"ossyra-bot","timestamp":"2026-04-30 11:18:24"}
+{"level":"info","message":"Found 12 cog files","service":"ossyra-bot","timestamp":"2026-04-30 11:18:24"}
+{"level":"info","message":"Loading cog: utils.js...","service":"ossyra-bot","timestamp":"2026-04-30 11:18:24"}
+{"level":"info","message":"Loaded cog: utils","service":"ossyra-bot","timestamp":"2026-04-30 11:18:24"}
+{"level":"info","message":"Loading cog: menu.js...","service":"ossyra-bot","timestamp":"2026-04-30 11:18:24"}
+{"level":"info","message":"Loaded cog: menu","service":"ossyra-bot","timestamp":"2026-04-30 11:18:24"}
+{"level":"info","message":"Loading cog: fun.js...","service":"ossyra-bot","timestamp":"2026-04-30 11:18:24"}
+{"level":"info","message":"Loaded cog: fun","service":"ossyra-bot","timestamp":"2026-04-30 11:18:24"}
+{"level":"info","message":"Loading cog: admin.js...","service":"ossyra-bot","timestamp":"2026-04-30 11:18:24"}
+{"level":"info","message":"Loaded cog: admin","service":"ossyra-bot","timestamp":"2026-04-30 11:18:24"}
+{"level":"info","message":"Loading cog: interaction-raid.js...","service":"ossyra-bot","timestamp":"2026-04-30 11:18:24"}
+{"level":"info","message":"Loaded cog: interaction-raid","service":"ossyra-bot","timestamp":"2026-04-30 11:18:24"}
+{"level":"info","message":"Loading cog: a-poll-raid.js...","service":"ossyra-bot","timestamp":"2026-04-30 11:18:24"}
+{"level":"info","message":"Loaded cog: poll-raid-ossyra","service":"ossyra-bot","timestamp":"2026-04-30 11:18:24"}
+{"level":"info","message":"Loading cog: e.js...","service":"ossyra-bot","timestamp":"2026-04-30 11:18:24"}
+{"level":"info","message":"Loaded cog: raid","service":"ossyra-bot","timestamp":"2026-04-30 11:18:24"}
+{"level":"info","message":"Loading cog: funny.js...","service":"ossyra-bot","timestamp":"2026-04-30 11:18:24"}
+{"level":"info","message":"Loaded cog: funny","service":"ossyra-bot","timestamp":"2026-04-30 11:18:24"}
+{"level":"info","message":"Loading cog: ghostping.js...","service":"ossyra-bot","timestamp":"2026-04-30 11:18:24"}
+{"level":"info","message":"Loaded cog: ghostping","service":"ossyra-bot","timestamp":"2026-04-30 11:18:24"}
+{"level":"info","message":"Loading cog: info.js...","service":"ossyra-bot","timestamp":"2026-04-30 11:18:24"}
+{"level":"info","message":"Loaded cog: info","service":"ossyra-bot","timestamp":"2026-04-30 11:18:24"}
+{"level":"info","message":"Loading cog: ip.js...","service":"ossyra-bot","timestamp":"2026-04-30 11:18:24"}
+{"level":"info","message":"Loaded cog: iplookup","service":"ossyra-bot","timestamp":"2026-04-30 11:18:24"}
+{"level":"info","message":"Loading cog: useless.js...","service":"ossyra-bot","timestamp":"2026-04-30 11:18:24"}
+{"level":"info","message":"Loaded cog: math","service":"ossyra-bot","timestamp":"2026-04-30 11:18:24"}
+{"level":"info","message":"All cogs loaded. Total: 12","service":"ossyra-bot","timestamp":"2026-04-30 11:18:24"}
+{"level":"info","message":"Loading commands from cogs...","service":"ossyra-bot","timestamp":"2026-04-30 11:18:24"}
+{"level":"info","message":"Loaded command: a-menu (from menu)","service":"ossyra-bot","timestamp":"2026-04-30 11:18:24"}
+{"level":"info","message":"Loaded command: f-ip (from fun)","service":"ossyra-bot","timestamp":"2026-04-30 11:18:24"}
+{"level":"info","message":"Loaded command: f-hijack (from fun)","service":"ossyra-bot","timestamp":"2026-04-30 11:18:24"}
+{"level":"info","message":"Loaded command: f-femboyify (from fun)","service":"ossyra-bot","timestamp":"2026-04-30 11:18:24"}
+{"level":"info","message":"Loaded command: f-furryify (from fun)","service":"ossyra-bot","timestamp":"2026-04-30 11:18:24"}
+{"level":"info","message":"Loaded command: f-ban (from fun)","service":"ossyra-bot","timestamp":"2026-04-30 11:18:24"}
+{"level":"info","message":"Loaded command: f-kick (from fun)","service":"ossyra-bot","timestamp":"2026-04-30 11:18:24"}
+{"level":"info","message":"Loaded command: f-rep (from fun)","service":"ossyra-bot","timestamp":"2026-04-30 11:18:24"}
+{"level":"info","message":"Loaded command: m-idtotoken (from fun)","service":"ossyra-bot","timestamp":"2026-04-30 11:18:24"}
+{"level":"info","message":"Loaded command: m-send (from fun)","service":"ossyra-bot","timestamp":"2026-04-30 11:18:24"}
+{"level":"info","message":"Loaded command: a-blame (from fun)","service":"ossyra-bot","timestamp":"2026-04-30 11:18:24"}
+{"level":"info","message":"Loaded command: e-ad (from fun)","service":"ossyra-bot","timestamp":"2026-04-30 11:18:24"}
+{"level":"info","message":"Loaded command: h-bl (from admin)","service":"ossyra-bot","timestamp":"2026-04-30 11:18:24"}
+{"level":"info","message":"Loaded command: h-unbl (from admin)","service":"ossyra-bot","timestamp":"2026-04-30 11:18:24"}
+{"level":"info","message":"Loaded command: h-downtime (from admin)","service":"ossyra-bot","timestamp":"2026-04-30 11:18:24"}
+{"level":"info","message":"Loaded command: language (from admin)","service":"ossyra-bot","timestamp":"2026-04-30 11:18:24"}
+{"level":"info","message":"Loaded command: a-interaction-r4id (from interaction-raid)","service":"ossyra-bot","timestamp":"2026-04-30 11:18:24"}
+{"level":"info","message":"Loaded command: rb (from interaction-raid)","service":"ossyra-bot","timestamp":"2026-04-30 11:18:24"}
+{"level":"info","message":"Loaded command: a-custom-poll (from poll-raid-ossyra)","service":"ossyra-bot","timestamp":"2026-04-30 11:18:24"}
+{"level":"info","message":"Loaded command: a-poll-raid (from poll-raid-ossyra)","service":"ossyra-bot","timestamp":"2026-04-30 11:18:24"}
+{"level":"info","message":"Loaded command: a-r4id-check (from raid)","service":"ossyra-bot","timestamp":"2026-04-30 11:18:24"}
+{"level":"info","message":"Loaded command: f-bitches (from funny)","service":"ossyra-bot","timestamp":"2026-04-30 11:18:24"}
+{"level":"info","message":"Loaded command: f-femboy-meter (from funny)","service":"ossyra-bot","timestamp":"2026-04-30 11:18:24"}
+{"level":"info","message":"Loaded command: f-furry-meter (from funny)","service":"ossyra-bot","timestamp":"2026-04-30 11:18:24"}
+{"level":"info","message":"Loaded command: f-jewify (from funny)","service":"ossyra-bot","timestamp":"2026-04-30 11:18:24"}
+{"level":"info","message":"Loaded command: a-ghostping (from ghostping)","service":"ossyra-bot","timestamp":"2026-04-30 11:18:24"}
+{"level":"info","message":"Loaded command: i-info (from info)","service":"ossyra-bot","timestamp":"2026-04-30 11:18:24"}
+{"level":"info","message":"Loaded command: i-ip (from iplookup)","service":"ossyra-bot","timestamp":"2026-04-30 11:18:24"}
+{"level":"info","message":"Loaded command: m-calculator (from math)","service":"ossyra-bot","timestamp":"2026-04-30 11:18:24"}
+{"level":"info","message":"Total commands loaded: 29","service":"ossyra-bot","timestamp":"2026-04-30 11:18:24"}
+{"level":"info","message":"Registering commands with Discord...","service":"ossyra-bot","timestamp":"2026-04-30 11:18:24"}
+{"level":"info","message":"Successfully registered 29 commands!","service":"ossyra-bot","timestamp":"2026-04-30 11:18:25"}
+{"level":"info","message":"Executing command: f-furryify by redaokiji67","service":"ossyra-bot","timestamp":"2026-04-30 11:19:50"}
+[11:20:17 AM] ℹ️ Logging in with bot token...
+[11:20:17 AM] ✅ 🤖 [Bot] Logged in as Ossyra Raiding Inc.™#6791
+[11:20:17 AM] ✅ [Blacklist] Loaded 16 users
+[11:20:17 AM] ℹ️ Maintenance mode: DISABLED
+[11:20:17 AM] ℹ️ 🚀 [Cogs] Loading cogs...
+[11:20:17 AM] ✅ [Cogs] Found 12 cog files
+[11:20:17 AM] ℹ️ [Cogs] Loading: utils.js
+[11:20:17 AM] ✅ [Cogs] ✅ Loaded utils
+[11:20:17 AM] ℹ️ [Cogs] Loading: menu.js
+[11:20:17 AM] ✅ [Cogs] ✅ Loaded menu
+[11:20:17 AM] ℹ️ [Cogs] Loading: fun.js
+[11:20:17 AM] ✅ [Cogs] ✅ Loaded fun
+[11:20:17 AM] ℹ️ [Cogs] Loading: admin.js
+[11:20:17 AM] ✅ [Cogs] ✅ Loaded admin
+[11:20:17 AM] ℹ️ [Cogs] Loading: interaction-raid.js
+[11:20:17 AM] ✅ [Cogs] ✅ Loaded interaction-raid
+[11:20:17 AM] ℹ️ [Cogs] Loading: a-poll-raid.js
+[11:20:17 AM] ✅ [Cogs] ✅ Loaded poll-raid-ossyra
+[11:20:17 AM] ℹ️ [Cogs] Loading: e.js
+[11:20:17 AM] ✅ [Cogs] ✅ Loaded raid
+[11:20:17 AM] ℹ️ [Cogs] Loading: funny.js
+[11:20:17 AM] ✅ [Cogs] ✅ Loaded funny
+[11:20:17 AM] ℹ️ [Cogs] Loading: ghostping.js
+[11:20:17 AM] ✅ [Cogs] ✅ Loaded ghostping
+[11:20:17 AM] ℹ️ [Cogs] Loading: info.js
+[11:20:17 AM] ✅ [Cogs] ✅ Loaded info
+[11:20:17 AM] ℹ️ [Cogs] Loading: ip.js
+[11:20:17 AM] ✅ [Cogs] ✅ Loaded iplookup
+[11:20:17 AM] ℹ️ [Cogs] Loading: useless.js
+[11:20:17 AM] ✅ [Cogs] ✅ Loaded math
+[11:20:17 AM] ✅ [Cogs] All 12 cogs loaded!
+[11:20:17 AM] ℹ️ [Commands] Loading from cogs...
+[11:20:17 AM] ℹ️ Loaded command: a-menu (from menu)
+[11:20:17 AM] ℹ️ Loaded command: f-ip (from fun)
+[11:20:17 AM] ℹ️ Loaded command: f-hijack (from fun)
+[11:20:17 AM] ℹ️ Loaded command: f-femboyify (from fun)
+[11:20:17 AM] ℹ️ Loaded command: f-furryify (from fun)
+[11:20:17 AM] ℹ️ Loaded command: f-ban (from fun)
+[11:20:17 AM] ℹ️ Loaded command: f-kick (from fun)
+[11:20:17 AM] ℹ️ Loaded command: f-rep (from fun)
+[11:20:17 AM] ℹ️ Loaded command: m-idtotoken (from fun)
+[11:20:17 AM] ℹ️ Loaded command: m-send (from fun)
+[11:20:17 AM] ℹ️ Loaded command: a-blame (from fun)
+[11:20:17 AM] ℹ️ Loaded command: e-ad (from fun)
+[11:20:17 AM] ℹ️ Loaded command: h-bl (from admin)
+[11:20:17 AM] ℹ️ Loaded command: h-unbl (from admin)
+[11:20:17 AM] ℹ️ Loaded command: h-downtime (from admin)
+[11:20:17 AM] ℹ️ Loaded command: language (from admin)
+[11:20:17 AM] ℹ️ Loaded command: a-interaction-r4id (from interaction-raid)
+[11:20:17 AM] ℹ️ Loaded command: rb (from interaction-raid)
+[11:20:17 AM] ℹ️ Loaded command: a-custom-poll (from poll-raid-ossyra)
+[11:20:17 AM] ℹ️ Loaded command: a-poll-raid (from poll-raid-ossyra)
+[11:20:17 AM] ℹ️ Loaded command: a-r4id-check (from raid)
+[11:20:17 AM] ℹ️ Loaded command: f-bitches (from funny)
+[11:20:17 AM] ℹ️ Loaded command: f-femboy-meter (from funny)
+[11:20:17 AM] ℹ️ Loaded command: f-furry-meter (from funny)
+[11:20:17 AM] ℹ️ Loaded command: f-jewify (from funny)
+[11:20:17 AM] ℹ️ Loaded command: a-ghostping (from ghostping)
+[11:20:17 AM] ℹ️ Loaded command: i-info (from info)
+[11:20:17 AM] ℹ️ Loaded command: i-ip (from iplookup)
+[11:20:17 AM] ℹ️ Loaded command: m-calculator (from math)
+[11:20:17 AM] ✅ [Commands] All 29 commands ready!
+[11:20:17 AM] ℹ️ [Discord] Registering commands...
+[11:20:18 AM] ℹ️ Successfully registered 29 commands!
+{"level":"info","message":"Executing command: a-ghostping by potato.dev_","service":"ossyra-bot","timestamp":"2026-04-30 11:22:17"}
+{"level":"info","message":"Executing command: a-blame by ownedbysvrn","service":"ossyra-bot","timestamp":"2026-04-30 11:22:18"}
+{"level":"info","message":"Executing command: a-ghostping by potato.dev_","service":"ossyra-bot","timestamp":"2026-04-30 11:22:59"}
+{"level":"info","message":"Executing command: f-ip by ownedbysvrn","service":"ossyra-bot","timestamp":"2026-04-30 11:23:44"}
+{"level":"info","message":"Executing command: a-r4id-check by kcsimga","service":"ossyra-bot","timestamp":"2026-04-30 11:24:06"}
+{"level":"info","message":"Executing command: a-menu by kcsimga","service":"ossyra-bot","timestamp":"2026-04-30 11:24:19"}
+{"level":"info","message":"Executing command: a-menu by kcsimga","service":"ossyra-bot","timestamp":"2026-04-30 11:24:33"}
+{"level":"info","message":"Executing command: a-menu by kcsimga","service":"ossyra-bot","timestamp":"2026-04-30 11:24:50"}
+{"level":"info","message":"Executing command: a-interaction-r4id by wapo0787","service":"ossyra-bot","timestamp":"2026-04-30 11:25:26"}
+[11:25:50 AM] ℹ️ Logging in with bot token...
+[11:25:51 AM] ✅ 🤖 [Bot] Logged in as Ossyra Raiding Inc.™#6791
+[11:25:51 AM] ✅ [Blacklist] Loaded 16 users
+[11:25:51 AM] ℹ️ Maintenance mode: DISABLED
+[11:25:51 AM] ℹ️ 🚀 [Cogs] Loading cogs...
+[11:25:51 AM] ✅ [Cogs] Found 12 cog files
+[11:25:51 AM] ℹ️ [Cogs] Loading: utils.js
+[11:25:51 AM] ✅ [Cogs] ✅ Loaded utils
+[11:25:51 AM] ℹ️ [Cogs] Loading: menu.js
+[11:25:51 AM] ✅ [Cogs] ✅ Loaded menu
+[11:25:51 AM] ℹ️ [Cogs] Loading: fun.js
+[11:25:51 AM] ✅ [Cogs] ✅ Loaded fun
+[11:25:51 AM] ℹ️ [Cogs] Loading: admin.js
+[11:25:51 AM] ✅ [Cogs] ✅ Loaded admin
+[11:25:51 AM] ℹ️ [Cogs] Loading: interaction-raid.js
+[11:25:51 AM] ✅ [Cogs] ✅ Loaded interaction-raid
+[11:25:51 AM] ℹ️ [Cogs] Loading: a-poll-raid.js
+[11:25:51 AM] ✅ [Cogs] ✅ Loaded poll-raid-ossyra
+[11:25:51 AM] ℹ️ [Cogs] Loading: e.js
+[11:25:51 AM] ✅ [Cogs] ✅ Loaded raid
+[11:25:51 AM] ℹ️ [Cogs] Loading: funny.js
+[11:25:51 AM] ✅ [Cogs] ✅ Loaded funny
+[11:25:51 AM] ℹ️ [Cogs] Loading: ghostping.js
+[11:25:51 AM] ✅ [Cogs] ✅ Loaded ghostping
+[11:25:51 AM] ℹ️ [Cogs] Loading: info.js
+[11:25:51 AM] ✅ [Cogs] ✅ Loaded info
+[11:25:51 AM] ℹ️ [Cogs] Loading: ip.js
+[11:25:51 AM] ✅ [Cogs] ✅ Loaded iplookup
+[11:25:51 AM] ℹ️ [Cogs] Loading: useless.js
+[11:25:51 AM] ✅ [Cogs] ✅ Loaded math
+[11:25:51 AM] ✅ [Cogs] All 12 cogs loaded!
+[11:25:51 AM] ℹ️ [Commands] Loading from cogs...
+[11:25:51 AM] ℹ️ Loaded command: a-menu (from menu)
+[11:25:51 AM] ℹ️ Loaded command: f-ip (from fun)
+[11:25:51 AM] ℹ️ Loaded command: f-hijack (from fun)
+[11:25:51 AM] ℹ️ Loaded command: f-femboyify (from fun)
+[11:25:51 AM] ℹ️ Loaded command: f-furryify (from fun)
+[11:25:51 AM] ℹ️ Loaded command: f-ban (from fun)
+[11:25:51 AM] ℹ️ Loaded command: f-kick (from fun)
+[11:25:51 AM] ℹ️ Loaded command: f-rep (from fun)
+[11:25:51 AM] ℹ️ Loaded command: m-idtotoken (from fun)
+[11:25:51 AM] ℹ️ Loaded command: m-send (from fun)
+[11:25:51 AM] ℹ️ Loaded command: a-blame (from fun)
+[11:25:51 AM] ℹ️ Loaded command: e-ad (from fun)
+[11:25:51 AM] ℹ️ Loaded command: h-bl (from admin)
+[11:25:51 AM] ℹ️ Loaded command: h-unbl (from admin)
+[11:25:51 AM] ℹ️ Loaded command: h-downtime (from admin)
+[11:25:51 AM] ℹ️ Loaded command: language (from admin)
+[11:25:51 AM] ℹ️ Loaded command: a-interaction-r4id (from interaction-raid)
+[11:25:51 AM] ℹ️ Loaded command: rb (from interaction-raid)
+[11:25:51 AM] ℹ️ Loaded command: a-custom-poll (from poll-raid-ossyra)
+[11:25:51 AM] ℹ️ Loaded command: a-poll-raid (from poll-raid-ossyra)
+[11:25:51 AM] ℹ️ Loaded command: a-r4id-check (from raid)
+[11:25:51 AM] ℹ️ Loaded command: f-bitches (from funny)
+[11:25:51 AM] ℹ️ Loaded command: f-femboy-meter (from funny)
+[11:25:51 AM] ℹ️ Loaded command: f-furry-meter (from funny)
+[11:25:51 AM] ℹ️ Loaded command: f-jewify (from funny)
+[11:25:51 AM] ℹ️ Loaded command: a-ghostping (from ghostping)
+[11:25:51 AM] ℹ️ Loaded command: i-info (from info)
+[11:25:51 AM] ℹ️ Loaded command: i-ip (from iplookup)
+[11:25:51 AM] ℹ️ Loaded command: m-calculator (from math)
+[11:25:51 AM] ✅ [Commands] All 29 commands ready!
+[11:25:51 AM] ℹ️ [Discord] Registering commands...
+[11:25:51 AM] ℹ️ Successfully registered 29 commands!
+[11:27:28 AM] ℹ️ [Command] wapo0787 → a-interaction-r4id
+{"level":"info","message":"Logging in with bot token...","service":"ossyra-bot","timestamp":"2026-04-30 11:30:28"}
+{"level":"info","message":"Bot logged in as Ossyra Raiding Inc.™#6791","service":"ossyra-bot","timestamp":"2026-04-30 11:30:29"}
+{"level":"info","message":"Loaded blacklist with 16 users","service":"ossyra-bot","timestamp":"2026-04-30 11:30:29"}
+{"level":"info","message":"Maintenance mode: DISABLED","service":"ossyra-bot","timestamp":"2026-04-30 11:30:29"}
+{"level":"info","message":"Loading cogs...","service":"ossyra-bot","timestamp":"2026-04-30 11:30:29"}
+{"level":"info","message":"Found 12 cog files","service":"ossyra-bot","timestamp":"2026-04-30 11:30:29"}
+{"level":"info","message":"Loading cog: utils.js...","service":"ossyra-bot","timestamp":"2026-04-30 11:30:29"}
+{"level":"info","message":"Loaded cog: utils","service":"ossyra-bot","timestamp":"2026-04-30 11:30:29"}
+{"level":"info","message":"Loading cog: menu.js...","service":"ossyra-bot","timestamp":"2026-04-30 11:30:29"}
+{"level":"info","message":"Loaded cog: menu","service":"ossyra-bot","timestamp":"2026-04-30 11:30:29"}
+{"level":"info","message":"Loading cog: fun.js...","service":"ossyra-bot","timestamp":"2026-04-30 11:30:29"}
+{"level":"info","message":"Loaded cog: fun","service":"ossyra-bot","timestamp":"2026-04-30 11:30:29"}
+{"level":"info","message":"Loading cog: admin.js...","service":"ossyra-bot","timestamp":"2026-04-30 11:30:29"}
+{"level":"info","message":"Loaded cog: admin","service":"ossyra-bot","timestamp":"2026-04-30 11:30:29"}
+{"level":"info","message":"Loading cog: interaction-raid.js...","service":"ossyra-bot","timestamp":"2026-04-30 11:30:29"}
+{"level":"info","message":"Loaded cog: interaction-raid","service":"ossyra-bot","timestamp":"2026-04-30 11:30:29"}
+{"level":"info","message":"Loading cog: a-poll-raid.js...","service":"ossyra-bot","timestamp":"2026-04-30 11:30:29"}
+{"level":"info","message":"Loaded cog: poll-raid-ossyra","service":"ossyra-bot","timestamp":"2026-04-30 11:30:29"}
+{"level":"info","message":"Loading cog: e.js...","service":"ossyra-bot","timestamp":"2026-04-30 11:30:29"}
+{"level":"info","message":"Loaded cog: raid","service":"ossyra-bot","timestamp":"2026-04-30 11:30:29"}
+{"level":"info","message":"Loading cog: funny.js...","service":"ossyra-bot","timestamp":"2026-04-30 11:30:29"}
+{"level":"info","message":"Loaded cog: funny","service":"ossyra-bot","timestamp":"2026-04-30 11:30:29"}
+{"level":"info","message":"Loading cog: ghostping.js...","service":"ossyra-bot","timestamp":"2026-04-30 11:30:29"}
+{"level":"info","message":"Loaded cog: ghostping","service":"ossyra-bot","timestamp":"2026-04-30 11:30:29"}
+{"level":"info","message":"Loading cog: info.js...","service":"ossyra-bot","timestamp":"2026-04-30 11:30:29"}
+{"level":"info","message":"Loaded cog: info","service":"ossyra-bot","timestamp":"2026-04-30 11:30:29"}
+{"level":"info","message":"Loading cog: ip.js...","service":"ossyra-bot","timestamp":"2026-04-30 11:30:29"}
+{"level":"info","message":"Loaded cog: iplookup","service":"ossyra-bot","timestamp":"2026-04-30 11:30:29"}
+{"level":"info","message":"Loading cog: useless.js...","service":"ossyra-bot","timestamp":"2026-04-30 11:30:29"}
+{"level":"info","message":"Loaded cog: math","service":"ossyra-bot","timestamp":"2026-04-30 11:30:29"}
+{"level":"info","message":"All cogs loaded. Total: 12","service":"ossyra-bot","timestamp":"2026-04-30 11:30:29"}
+{"level":"info","message":"Loading commands from cogs...","service":"ossyra-bot","timestamp":"2026-04-30 11:30:29"}
+{"level":"info","message":"Loaded command: a-menu (from menu)","service":"ossyra-bot","timestamp":"2026-04-30 11:30:29"}
+{"level":"info","message":"Loaded command: f-ip (from fun)","service":"ossyra-bot","timestamp":"2026-04-30 11:30:29"}
+{"level":"info","message":"Loaded command: f-hijack (from fun)","service":"ossyra-bot","timestamp":"2026-04-30 11:30:29"}
+{"level":"info","message":"Loaded command: f-femboyify (from fun)","service":"ossyra-bot","timestamp":"2026-04-30 11:30:29"}
+{"level":"info","message":"Loaded command: f-furryify (from fun)","service":"ossyra-bot","timestamp":"2026-04-30 11:30:29"}
+{"level":"info","message":"Loaded command: f-ban (from fun)","service":"ossyra-bot","timestamp":"2026-04-30 11:30:29"}
+{"level":"info","message":"Loaded command: f-kick (from fun)","service":"ossyra-bot","timestamp":"2026-04-30 11:30:29"}
+{"level":"info","message":"Loaded command: f-rep (from fun)","service":"ossyra-bot","timestamp":"2026-04-30 11:30:29"}
+{"level":"info","message":"Loaded command: m-idtotoken (from fun)","service":"ossyra-bot","timestamp":"2026-04-30 11:30:29"}
+{"level":"info","message":"Loaded command: m-send (from fun)","service":"ossyra-bot","timestamp":"2026-04-30 11:30:29"}
+{"level":"info","message":"Loaded command: a-blame (from fun)","service":"ossyra-bot","timestamp":"2026-04-30 11:30:29"}
+{"level":"info","message":"Loaded command: e-ad (from fun)","service":"ossyra-bot","timestamp":"2026-04-30 11:30:29"}
+{"level":"info","message":"Loaded command: h-bl (from admin)","service":"ossyra-bot","timestamp":"2026-04-30 11:30:29"}
+{"level":"info","message":"Loaded command: h-unbl (from admin)","service":"ossyra-bot","timestamp":"2026-04-30 11:30:29"}
+{"level":"info","message":"Loaded command: h-downtime (from admin)","service":"ossyra-bot","timestamp":"2026-04-30 11:30:29"}
+{"level":"info","message":"Loaded command: language (from admin)","service":"ossyra-bot","timestamp":"2026-04-30 11:30:29"}
+{"level":"info","message":"Loaded command: a-interaction-r4id (from interaction-raid)","service":"ossyra-bot","timestamp":"2026-04-30 11:30:29"}
+{"level":"info","message":"Loaded command: rb (from interaction-raid)","service":"ossyra-bot","timestamp":"2026-04-30 11:30:29"}
+{"level":"info","message":"Loaded command: a-custom-poll (from poll-raid-ossyra)","service":"ossyra-bot","timestamp":"2026-04-30 11:30:29"}
+{"level":"info","message":"Loaded command: a-poll-raid (from poll-raid-ossyra)","service":"ossyra-bot","timestamp":"2026-04-30 11:30:29"}
+{"level":"info","message":"Loaded command: a-r4id-check (from raid)","service":"ossyra-bot","timestamp":"2026-04-30 11:30:29"}
+{"level":"info","message":"Loaded command: f-bitches (from funny)","service":"ossyra-bot","timestamp":"2026-04-30 11:30:29"}
+{"level":"info","message":"Loaded command: f-femboy-meter (from funny)","service":"ossyra-bot","timestamp":"2026-04-30 11:30:29"}
+{"level":"info","message":"Loaded command: f-furry-meter (from funny)","service":"ossyra-bot","timestamp":"2026-04-30 11:30:29"}
+{"level":"info","message":"Loaded command: f-jewify (from funny)","service":"ossyra-bot","timestamp":"2026-04-30 11:30:29"}
+{"level":"info","message":"Loaded command: a-ghostping (from ghostping)","service":"ossyra-bot","timestamp":"2026-04-30 11:30:29"}
+{"level":"info","message":"Loaded command: i-info (from info)","service":"ossyra-bot","timestamp":"2026-04-30 11:30:29"}
+{"level":"info","message":"Loaded command: i-ip (from iplookup)","service":"ossyra-bot","timestamp":"2026-04-30 11:30:29"}
+{"level":"info","message":"Loaded command: m-calculator (from math)","service":"ossyra-bot","timestamp":"2026-04-30 11:30:29"}
+{"level":"info","message":"Total commands loaded: 29","service":"ossyra-bot","timestamp":"2026-04-30 11:30:29"}
+{"level":"info","message":"Registering commands with Discord...","service":"ossyra-bot","timestamp":"2026-04-30 11:30:29"}
+{"level":"info","message":"Successfully registered 29 commands!","service":"ossyra-bot","timestamp":"2026-04-30 11:30:30"}
+{"level":"info","message":"Logging in with bot token...","service":"ossyra-bot","timestamp":"2026-04-30 11:30:58"}
+{"level":"info","message":"Bot logged in as Ossyra Raiding Inc.™#6791","service":"ossyra-bot","timestamp":"2026-04-30 11:30:59"}
+{"level":"info","message":"Logging in with bot token...","service":"ossyra-bot","timestamp":"2026-04-30 11:33:16"}
+{"level":"info","message":"Bot logged in as Ossyra Raiding Inc.™#6791","service":"ossyra-bot","timestamp":"2026-04-30 11:33:17"}
+{"level":"info","message":"Loaded blacklist with 16 users","service":"ossyra-bot","timestamp":"2026-04-30 11:33:17"}
+{"level":"info","message":"Maintenance mode: DISABLED","service":"ossyra-bot","timestamp":"2026-04-30 11:33:17"}
+{"level":"info","message":"Loading cogs...","service":"ossyra-bot","timestamp":"2026-04-30 11:33:17"}
+{"level":"info","message":"Found 12 cog files","service":"ossyra-bot","timestamp":"2026-04-30 11:33:17"}
+{"level":"info","message":"Loading cog: utils.js...","service":"ossyra-bot","timestamp":"2026-04-30 11:33:17"}
+{"level":"info","message":"Loaded cog: utils","service":"ossyra-bot","timestamp":"2026-04-30 11:33:17"}
+{"level":"info","message":"Loading cog: menu.js...","service":"ossyra-bot","timestamp":"2026-04-30 11:33:17"}
+{"level":"info","message":"Loaded cog: menu","service":"ossyra-bot","timestamp":"2026-04-30 11:33:17"}
+{"level":"info","message":"Loading cog: fun.js...","service":"ossyra-bot","timestamp":"2026-04-30 11:33:17"}
+{"level":"info","message":"Loaded cog: fun","service":"ossyra-bot","timestamp":"2026-04-30 11:33:17"}
+{"level":"info","message":"Loading cog: admin.js...","service":"ossyra-bot","timestamp":"2026-04-30 11:33:17"}
+{"level":"info","message":"Loaded cog: admin","service":"ossyra-bot","timestamp":"2026-04-30 11:33:17"}
+{"level":"info","message":"Loading cog: interaction-raid.js...","service":"ossyra-bot","timestamp":"2026-04-30 11:33:17"}
+{"level":"info","message":"Loaded cog: interaction-raid","service":"ossyra-bot","timestamp":"2026-04-30 11:33:17"}
+{"level":"info","message":"Loading cog: a-poll-raid.js...","service":"ossyra-bot","timestamp":"2026-04-30 11:33:17"}
+{"level":"info","message":"Loaded cog: poll-raid-ossyra","service":"ossyra-bot","timestamp":"2026-04-30 11:33:17"}
+{"level":"info","message":"Loading cog: e.js...","service":"ossyra-bot","timestamp":"2026-04-30 11:33:17"}
+{"level":"info","message":"Loaded cog: raid","service":"ossyra-bot","timestamp":"2026-04-30 11:33:17"}
+{"level":"info","message":"Loading cog: funny.js...","service":"ossyra-bot","timestamp":"2026-04-30 11:33:17"}
+{"level":"info","message":"Loaded cog: funny","service":"ossyra-bot","timestamp":"2026-04-30 11:33:17"}
+{"level":"info","message":"Loading cog: ghostping.js...","service":"ossyra-bot","timestamp":"2026-04-30 11:33:17"}
+{"level":"info","message":"Loaded cog: ghostping","service":"ossyra-bot","timestamp":"2026-04-30 11:33:17"}
+{"level":"info","message":"Loading cog: info.js...","service":"ossyra-bot","timestamp":"2026-04-30 11:33:17"}
+{"level":"info","message":"Loaded cog: info","service":"ossyra-bot","timestamp":"2026-04-30 11:33:17"}
+{"level":"info","message":"Loading cog: ip.js...","service":"ossyra-bot","timestamp":"2026-04-30 11:33:17"}
+{"level":"info","message":"Loaded cog: iplookup","service":"ossyra-bot","timestamp":"2026-04-30 11:33:17"}
+{"level":"info","message":"Loading cog: useless.js...","service":"ossyra-bot","timestamp":"2026-04-30 11:33:17"}
+{"level":"info","message":"Loaded cog: math","service":"ossyra-bot","timestamp":"2026-04-30 11:33:17"}
+{"level":"info","message":"All cogs loaded. Total: 12","service":"ossyra-bot","timestamp":"2026-04-30 11:33:17"}
+{"level":"info","message":"Loading commands from cogs...","service":"ossyra-bot","timestamp":"2026-04-30 11:33:17"}
+{"level":"info","message":"Loaded command: a-menu (from menu)","service":"ossyra-bot","timestamp":"2026-04-30 11:33:17"}
+{"level":"info","message":"Loaded command: f-ip (from fun)","service":"ossyra-bot","timestamp":"2026-04-30 11:33:17"}
+{"level":"info","message":"Loaded command: f-hijack (from fun)","service":"ossyra-bot","timestamp":"2026-04-30 11:33:17"}
+{"level":"info","message":"Loaded command: f-femboyify (from fun)","service":"ossyra-bot","timestamp":"2026-04-30 11:33:17"}
+{"level":"info","message":"Loaded command: f-furryify (from fun)","service":"ossyra-bot","timestamp":"2026-04-30 11:33:17"}
+{"level":"info","message":"Loaded command: f-ban (from fun)","service":"ossyra-bot","timestamp":"2026-04-30 11:33:17"}
+{"level":"info","message":"Loaded command: f-kick (from fun)","service":"ossyra-bot","timestamp":"2026-04-30 11:33:17"}
+{"level":"info","message":"Loaded command: f-rep (from fun)","service":"ossyra-bot","timestamp":"2026-04-30 11:33:17"}
+{"level":"info","message":"Loaded command: m-idtotoken (from fun)","service":"ossyra-bot","timestamp":"2026-04-30 11:33:17"}
+{"level":"info","message":"Loaded command: m-send (from fun)","service":"ossyra-bot","timestamp":"2026-04-30 11:33:17"}
+{"level":"info","message":"Loaded command: a-blame (from fun)","service":"ossyra-bot","timestamp":"2026-04-30 11:33:17"}
+{"level":"info","message":"Loaded command: e-ad (from fun)","service":"ossyra-bot","timestamp":"2026-04-30 11:33:17"}
+{"level":"info","message":"Loaded command: h-bl (from admin)","service":"ossyra-bot","timestamp":"2026-04-30 11:33:17"}
+{"level":"info","message":"Loaded command: h-unbl (from admin)","service":"ossyra-bot","timestamp":"2026-04-30 11:33:17"}
+{"level":"info","message":"Loaded command: h-downtime (from admin)","service":"ossyra-bot","timestamp":"2026-04-30 11:33:17"}
+{"level":"info","message":"Loaded command: language (from admin)","service":"ossyra-bot","timestamp":"2026-04-30 11:33:17"}
+{"level":"info","message":"Loaded command: a-interaction-r4id (from interaction-raid)","service":"ossyra-bot","timestamp":"2026-04-30 11:33:17"}
+{"level":"info","message":"Loaded command: rb (from interaction-raid)","service":"ossyra-bot","timestamp":"2026-04-30 11:33:17"}
+{"level":"info","message":"Loaded command: a-custom-poll (from poll-raid-ossyra)","service":"ossyra-bot","timestamp":"2026-04-30 11:33:17"}
+{"level":"info","message":"Loaded command: a-poll-raid (from poll-raid-ossyra)","service":"ossyra-bot","timestamp":"2026-04-30 11:33:17"}
+{"level":"info","message":"Loaded command: a-r4id-check (from raid)","service":"ossyra-bot","timestamp":"2026-04-30 11:33:17"}
+{"level":"info","message":"Loaded command: f-bitches (from funny)","service":"ossyra-bot","timestamp":"2026-04-30 11:33:17"}
+{"level":"info","message":"Loaded command: f-femboy-meter (from funny)","service":"ossyra-bot","timestamp":"2026-04-30 11:33:17"}
+{"level":"info","message":"Loaded command: f-furry-meter (from funny)","service":"ossyra-bot","timestamp":"2026-04-30 11:33:17"}
+{"level":"info","message":"Loaded command: f-jewify (from funny)","service":"ossyra-bot","timestamp":"2026-04-30 11:33:17"}
+{"level":"info","message":"Loaded command: a-ghostping (from ghostping)","service":"ossyra-bot","timestamp":"2026-04-30 11:33:17"}
+{"level":"info","message":"Loaded command: i-info (from info)","service":"ossyra-bot","timestamp":"2026-04-30 11:33:17"}
+{"level":"info","message":"Loaded command: i-ip (from iplookup)","service":"ossyra-bot","timestamp":"2026-04-30 11:33:17"}
+{"level":"info","message":"Loaded command: m-calculator (from math)","service":"ossyra-bot","timestamp":"2026-04-30 11:33:17"}
+{"level":"info","message":"Total commands loaded: 29","service":"ossyra-bot","timestamp":"2026-04-30 11:33:17"}
+{"level":"info","message":"Registering commands with Discord...","service":"ossyra-bot","timestamp":"2026-04-30 11:33:17"}
+{"level":"info","message":"Successfully registered 29 commands!","service":"ossyra-bot","timestamp":"2026-04-30 11:33:17"}

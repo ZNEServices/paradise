@@ -1,0 +1,9 @@
+{
+  "type": "module",
+  "dependencies": {
+    "@napi-rs/canvas": "^0.1.97",
+    "canvas": "^3.2.1",
+    "discord.js": "^14.25.1",
+    "node-fetch": "^3.3.2"
+  }
+}

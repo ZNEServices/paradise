@@ -1,0 +1,14 @@
+{
+  "name": "kahoot-flooder-bot",
+  "version": "1.0.0",
+  "description": "Discord Kahoot Flood Bot",
+  "main": "index.js",
+  "scripts": {
+    "start": "node index.js"
+  },
+  "dependencies": {
+    "discord.js": "^14.14.1",
+    "kahoot.js-latest": "^1.0.7",
+    "random-name": "^0.1.2"
+  }
+}

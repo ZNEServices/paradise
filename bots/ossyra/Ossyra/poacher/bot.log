@@ -1,0 +1,297 @@
+2026-03-25 11:17:25,774 - discord.client - WARNING - PyNaCl is not installed, voice will NOT be supported
+2026-03-25 11:17:25,774 - discord.client - WARNING - davey is not installed, voice will NOT be supported
+2026-03-25 11:19:37,498 - discord.client - WARNING - PyNaCl is not installed, voice will NOT be supported
+2026-03-25 11:19:37,498 - discord.client - WARNING - davey is not installed, voice will NOT be supported
+2026-03-25 11:19:37,500 - __main__ - INFO - Starting Ossyra Relay Bot...
+2026-03-25 11:19:37,504 - discord.client - INFO - logging in using static token
+2026-03-25 11:19:38,237 - __main__ - INFO - Bot setup complete
+2026-03-25 11:19:38,691 - discord.gateway - INFO - Shard ID None has connected to Gateway (Session ID: 21dd142686f90cc068d76de18ce0ebb4).
+2026-03-25 11:19:40,829 - __main__ - INFO - Bot is online: Ossyra Raiding Inc.'s Poacher#7144 (ID: 1452405196381491342)
+2026-03-25 11:19:40,829 - __main__ - INFO - Serving 3 guilds
+2026-03-25 11:21:14,384 - discord.client - WARNING - PyNaCl is not installed, voice will NOT be supported
+2026-03-25 11:21:14,384 - discord.client - WARNING - davey is not installed, voice will NOT be supported
+2026-03-25 11:21:14,385 - __main__ - INFO - Starting Ossyra Relay Bot...
+2026-03-25 11:21:14,387 - discord.client - INFO - logging in using static token
+2026-03-25 11:21:14,819 - __main__ - INFO - Bot setup complete
+2026-03-25 11:21:15,325 - discord.gateway - INFO - Shard ID None has connected to Gateway (Session ID: e99de301edd7f27d85bfa4b69135e23d).
+2026-03-25 11:21:17,358 - __main__ - INFO - Bot is online: Ossyra Raiding Inc.'s Poacher#7144 (ID: 1452405196381491342)
+2026-03-25 11:21:17,358 - __main__ - INFO - Serving 4 guilds
+2026-03-25 11:22:35,247 - __main__ - INFO - Invalid invite detected from arkoorsmth in Ossyra
+2026-03-25 11:23:16,155 - __main__ - INFO - Invalid invite detected from arkoorsmth in Rynzen
+2026-03-25 11:24:15,670 - discord.app_commands.tree - ERROR - Ignoring exception in command tree
+Traceback (most recent call last):
+  File "C:\Users\Tmpea\AppData\Roaming\Python\Python314\site-packages\discord\app_commands\tree.py", line 1138, in wrapper
+    await self._call(interaction)
+  File "C:\Users\Tmpea\AppData\Roaming\Python\Python314\site-packages\discord\app_commands\tree.py", line 1270, in _call
+    command, options = self._get_app_command_options(data)
+                       ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~^^^^^^
+  File "C:\Users\Tmpea\AppData\Roaming\Python\Python314\site-packages\discord\app_commands\tree.py", line 1174, in _get_app_command_options
+    raise CommandNotFound(name, parents)
+discord.app_commands.errors.CommandNotFound: Application command 'help' not found
+2026-03-25 12:20:09,641 - discord.client - WARNING - PyNaCl is not installed, voice will NOT be supported
+2026-03-25 12:20:09,641 - discord.client - WARNING - davey is not installed, voice will NOT be supported
+2026-03-25 12:20:09,642 - __main__ - INFO - Starting Ossyra Relay Bot...
+2026-03-25 12:20:09,643 - discord.client - INFO - logging in using static token
+2026-03-25 12:20:10,408 - __main__ - INFO - Bot setup complete
+2026-03-25 12:20:10,951 - discord.gateway - INFO - Shard ID None has connected to Gateway (Session ID: 219d911f6c6610963a42df88d365c365).
+2026-03-25 12:20:13,107 - __main__ - INFO - Bot is online: Ossyra Raiding Inc.'s Poacher#7144 (ID: 1452405196381491342)
+2026-03-25 12:20:13,108 - __main__ - INFO - Serving 5 guilds
+2026-03-25 12:20:13,143 - __main__ - WARNING - Could not find channel for Lucid with ID 1453052076874793000
+2026-03-25 12:20:13,149 - __main__ - WARNING - Could not find channel for ZNE with ID 1486398293054459934
+2026-03-25 12:21:50,841 - __main__ - INFO - Message received in Rynzen from roblox_gamer0062
+2026-03-25 12:21:50,841 - __main__ - INFO - Invite code found: 2YgTe4cH
+2026-03-25 12:21:51,209 - __main__ - INFO - Relay content prepared: ## Poached R4id
+
+� https://discord.gg/2YgTe4cH
+
+Reason: could someone raid ts im just extremely bored
+
+2026-03-25 12:21:51,623 - __main__ - WARNING - Channel 1453052076874793000 not found in cache for Lucid, attempting to fetch...
+2026-03-25 12:21:51,624 - __main__ - WARNING - Guild 1453052076874793000 not found for Lucid
+2026-03-25 12:21:51,624 - __main__ - ERROR - Could not find channel for Lucid
+2026-03-25 12:22:15,089 - __main__ - WARNING - Channel not configured for DNEZ, skipping
+2026-03-25 12:22:15,089 - __main__ - INFO - Skipping source server: Rynzen
+2026-03-25 12:22:15,764 - __main__ - WARNING - Channel 1486398293054459934 not found in cache for ZNE, attempting to fetch...
+2026-03-25 12:22:15,764 - __main__ - WARNING - Guild 1459804477770039386 not found for ZNE
+2026-03-25 12:22:15,764 - __main__ - ERROR - Could not find channel for ZNE
+2026-03-25 12:22:15,764 - __main__ - INFO - Invite relay summary: 3 successful, 3 failed
+2026-03-25 12:22:59,285 - __main__ - INFO - Message received in Rynzen from c4nin3_gutz
+2026-03-25 12:23:10,132 - __main__ - INFO - Message received in Rynzen from roblox_gamer0062
+2026-03-25 12:26:22,639 - discord.client - WARNING - PyNaCl is not installed, voice will NOT be supported
+2026-03-25 12:26:22,639 - discord.client - WARNING - davey is not installed, voice will NOT be supported
+2026-03-25 12:26:22,641 - __main__ - INFO - Starting Ossyra Relay Bot...
+2026-03-25 12:26:22,642 - discord.client - INFO - logging in using static token
+2026-03-25 12:26:23,147 - __main__ - INFO - Bot setup complete
+2026-03-25 12:26:24,013 - discord.gateway - INFO - Shard ID None has connected to Gateway (Session ID: a4873d68b46d2eb2a80967174b422ded).
+2026-03-25 12:26:26,152 - __main__ - INFO - Bot is online: Ossyra Raiding Inc.'s Poacher#7144 (ID: 1452405196381491342)
+2026-03-25 12:26:26,152 - __main__ - INFO - Serving 5 guilds
+2026-03-25 12:26:26,152 - __main__ - INFO - Found channel for Ossyra: #💬︱𝐑𝐞𝐪𝐮𝐞𝐬𝐭-𝐚-𝐫4𝐢𝐝 in Ossyra R4iding Inc.™ ~ dj2l
+2026-03-25 12:26:26,153 - __main__ - WARNING - Could not find channel for Lucid with ID 1453052076874793000
+2026-03-25 12:26:26,153 - __main__ - INFO - Found channel for Vision: #ᴿᵉqᵘᵉˢᵗ︲ᴿᵃˡᵈ in Vision™
+2026-03-25 12:26:26,153 - __main__ - INFO - Found channel for Rynzen: #⚔️〢request-a-r4id in RynZen — dj2l
+2026-03-25 12:26:26,153 - __main__ - INFO - Found channel for Rynzen 2: #╰┈➤request-raidsˎˊ˗ in RynZen [backup server]
+2026-03-25 12:26:26,154 - __main__ - WARNING - Could not find channel for Phantom with ID 1449817825786073272
+2026-03-25 12:33:45,925 - __main__ - INFO - Message received in Rynzen from c4nin3_gutz
+2026-03-25 12:33:46,334 - discord.app_commands.tree - ERROR - Ignoring exception in command tree
+Traceback (most recent call last):
+  File "C:\Users\Tmpea\AppData\Roaming\Python\Python314\site-packages\discord\app_commands\tree.py", line 1138, in wrapper
+    await self._call(interaction)
+  File "C:\Users\Tmpea\AppData\Roaming\Python\Python314\site-packages\discord\app_commands\tree.py", line 1270, in _call
+    command, options = self._get_app_command_options(data)
+                       ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~^^^^^^
+  File "C:\Users\Tmpea\AppData\Roaming\Python\Python314\site-packages\discord\app_commands\tree.py", line 1174, in _get_app_command_options
+    raise CommandNotFound(name, parents)
+discord.app_commands.errors.CommandNotFound: Application command 'help' not found
+2026-03-25 12:35:16,535 - __main__ - INFO - Message received in Rynzen from roblox_gamer0062
+2026-03-25 12:38:25,354 - discord.app_commands.tree - ERROR - Ignoring exception in command tree
+Traceback (most recent call last):
+  File "C:\Users\Tmpea\AppData\Roaming\Python\Python314\site-packages\discord\app_commands\tree.py", line 1138, in wrapper
+    await self._call(interaction)
+  File "C:\Users\Tmpea\AppData\Roaming\Python\Python314\site-packages\discord\app_commands\tree.py", line 1270, in _call
+    command, options = self._get_app_command_options(data)
+                       ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~^^^^^^
+  File "C:\Users\Tmpea\AppData\Roaming\Python\Python314\site-packages\discord\app_commands\tree.py", line 1174, in _get_app_command_options
+    raise CommandNotFound(name, parents)
+discord.app_commands.errors.CommandNotFound: Application command 'help' not found
+2026-03-25 12:38:49,471 - discord.app_commands.tree - ERROR - Ignoring exception in command tree
+Traceback (most recent call last):
+  File "C:\Users\Tmpea\AppData\Roaming\Python\Python314\site-packages\discord\app_commands\tree.py", line 1138, in wrapper
+    await self._call(interaction)
+  File "C:\Users\Tmpea\AppData\Roaming\Python\Python314\site-packages\discord\app_commands\tree.py", line 1270, in _call
+    command, options = self._get_app_command_options(data)
+                       ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~^^^^^^
+  File "C:\Users\Tmpea\AppData\Roaming\Python\Python314\site-packages\discord\app_commands\tree.py", line 1174, in _get_app_command_options
+    raise CommandNotFound(name, parents)
+discord.app_commands.errors.CommandNotFound: Application command 'help' not found
+2026-03-25 12:39:09,455 - discord.app_commands.tree - ERROR - Ignoring exception in command tree
+Traceback (most recent call last):
+  File "C:\Users\Tmpea\AppData\Roaming\Python\Python314\site-packages\discord\app_commands\tree.py", line 1138, in wrapper
+    await self._call(interaction)
+  File "C:\Users\Tmpea\AppData\Roaming\Python\Python314\site-packages\discord\app_commands\tree.py", line 1270, in _call
+    command, options = self._get_app_command_options(data)
+                       ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~^^^^^^
+  File "C:\Users\Tmpea\AppData\Roaming\Python\Python314\site-packages\discord\app_commands\tree.py", line 1174, in _get_app_command_options
+    raise CommandNotFound(name, parents)
+discord.app_commands.errors.CommandNotFound: Application command 'ping' not found
+2026-03-25 12:49:26,866 - discord.client - WARNING - PyNaCl is not installed, voice will NOT be supported
+2026-03-25 12:49:26,866 - discord.client - WARNING - davey is not installed, voice will NOT be supported
+2026-03-25 12:49:26,868 - __main__ - INFO - Starting Ossyra Relay Bot...
+2026-03-25 12:49:26,868 - discord.client - INFO - logging in using static token
+2026-03-25 12:49:27,362 - __main__ - INFO - Bot setup complete
+2026-03-25 12:49:27,898 - discord.gateway - INFO - Shard ID None has connected to Gateway (Session ID: a1e89a5c7eb3dc9f75faf37368f788cb).
+2026-03-25 12:49:31,562 - __main__ - INFO - Bot is online: Ossyra Raiding Inc.'s Poacher#7144 (ID: 1452405196381491342)
+2026-03-25 12:49:31,562 - __main__ - INFO - Serving 8 guilds
+2026-03-25 12:49:31,562 - __main__ - INFO - Found channel for Ossyra: #💬︱𝐑𝐞𝐪𝐮𝐞𝐬𝐭-𝐚-𝐫4𝐢𝐝 in Ossyra R4iding Inc.™ ~ dj2l
+2026-03-25 12:49:31,562 - __main__ - INFO - Found channel for ZNE: #⚔️〣requst-a-r4id in Z.N.E ∘ 0.6K
+2026-03-25 12:49:31,563 - __main__ - INFO - Found channel for Vision: #ᴿᵉqᵘᵉˢᵗ︲ᴿᵃˡᵈ in Vision™
+2026-03-25 12:49:31,563 - __main__ - INFO - Found channel for Rynzen: #⚔️〢request-a-r4id in RynZen — dj2l
+2026-03-25 12:49:31,563 - __main__ - INFO - Found channel for Rynzen 2: #╰┈➤request-raidsˎˊ˗ in RynZen [backup server]
+2026-03-25 12:49:31,563 - __main__ - WARNING - Could not find channel for Phantom with ID 1449817825786073272
+2026-03-25 12:49:37,027 - __main__ - INFO - Announcement sent to Ossyra
+2026-03-25 12:49:37,475 - __main__ - INFO - Announcement sent to ZNE
+2026-03-25 12:49:38,011 - __main__ - INFO - Announcement sent to Vision
+2026-03-25 12:49:38,184 - __main__ - INFO - Announcement sent to Rynzen
+2026-03-25 12:49:38,606 - __main__ - INFO - Announcement sent to Rynzen 2
+2026-03-25 12:49:38,606 - __main__ - WARNING - Channel not found for Phantom
+2026-03-25 12:51:48,673 - discord.client - WARNING - PyNaCl is not installed, voice will NOT be supported
+2026-03-25 12:51:48,673 - discord.client - WARNING - davey is not installed, voice will NOT be supported
+2026-03-25 12:51:48,674 - __main__ - INFO - Starting Ossyra Relay Bot...
+2026-03-25 12:51:48,675 - discord.client - INFO - logging in using static token
+2026-03-25 12:51:49,255 - __main__ - INFO - Bot setup complete
+2026-03-25 12:51:49,837 - discord.gateway - INFO - Shard ID None has connected to Gateway (Session ID: 66a8172b7df89734823c4e3db0341aa8).
+2026-03-25 12:51:53,989 - __main__ - INFO - Bot is online: Ossyra Raiding Inc.'s Poacher#7144 (ID: 1452405196381491342)
+2026-03-25 12:51:53,989 - __main__ - INFO - Serving 9 guilds
+2026-03-25 12:51:53,989 - __main__ - INFO - Found channel for Ossyra: #💬︱𝐑𝐞𝐪𝐮𝐞𝐬𝐭-𝐚-𝐫4𝐢𝐝 in Ossyra R4iding Inc.™ ~ dj2l
+2026-03-25 12:51:53,989 - __main__ - INFO - Found channel for ZNE: #⚔️〣requst-a-r4id in Z.N.E ∘ 0.6K
+2026-03-25 12:51:53,989 - __main__ - INFO - Found channel for Vision: #ᴿᵉqᵘᵉˢᵗ︲ᴿᵃˡᵈ in Vision™
+2026-03-25 12:51:53,990 - __main__ - INFO - Found channel for DNEZ: #⚔️│request-a-r4id in 🎀 dnez | 3.2K
+2026-03-25 12:51:53,990 - __main__ - INFO - Found channel for Rynzen: #⚔️〢request-a-r4id in RynZen — dj2l
+2026-03-25 12:51:53,990 - __main__ - INFO - Found channel for Rynzen 2: #╰┈➤request-raidsˎˊ˗ in RynZen [backup server]
+2026-03-25 12:51:53,990 - __main__ - WARNING - Could not find channel for Phantom with ID 1449817825786073272
+2026-03-25 12:51:58,554 - __main__ - INFO - Message received in Ossyra from arkoorsmth
+2026-03-25 12:51:58,555 - __main__ - INFO - Invite code found: test123
+2026-03-25 12:51:58,806 - __main__ - INFO - Relay content prepared
+2026-03-25 12:51:58,807 - __main__ - INFO - Skipping source server: Ossyra
+2026-03-25 12:51:59,462 - __main__ - INFO - Relayed invite from Ossyra to ZNE
+2026-03-25 12:52:01,222 - __main__ - INFO - Relayed invite from Ossyra to Vision
+2026-03-25 12:52:03,198 - __main__ - INFO - Relayed invite from Ossyra to DNEZ
+2026-03-25 12:52:03,392 - __main__ - INFO - Relayed invite from Ossyra to Rynzen
+2026-03-25 12:52:03,738 - __main__ - INFO - Relayed invite from Ossyra to Rynzen 2
+2026-03-25 12:52:03,739 - __main__ - WARNING - Channel not found in cache for Phantom, attempting to fetch...
+2026-03-25 12:52:03,739 - __main__ - WARNING - Guild not found for Phantom
+2026-03-25 12:52:03,739 - __main__ - ERROR - Could not find channel for Phantom
+2026-03-25 12:52:03,739 - __main__ - INFO - Invite relay summary: 5 successful, 1 failed
+2026-03-25 12:55:17,757 - __main__ - INFO - Message received in Rynzen from roblox_gamer0062
+2026-03-25 12:55:23,905 - __main__ - INFO - Message received in Rynzen from c4nin3_gutz
+2026-03-25 13:09:46,889 - discord.app_commands.tree - ERROR - Ignoring exception in command tree
+Traceback (most recent call last):
+  File "C:\Users\Tmpea\AppData\Roaming\Python\Python314\site-packages\discord\app_commands\tree.py", line 1138, in wrapper
+    await self._call(interaction)
+  File "C:\Users\Tmpea\AppData\Roaming\Python\Python314\site-packages\discord\app_commands\tree.py", line 1270, in _call
+    command, options = self._get_app_command_options(data)
+                       ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~^^^^^^
+  File "C:\Users\Tmpea\AppData\Roaming\Python\Python314\site-packages\discord\app_commands\tree.py", line 1174, in _get_app_command_options
+    raise CommandNotFound(name, parents)
+discord.app_commands.errors.CommandNotFound: Application command 'ping' not found
+2026-03-25 13:19:20,182 - discord.gateway - INFO - Shard ID None has successfully RESUMED session 66a8172b7df89734823c4e3db0341aa8.
+2026-03-25 14:48:16,078 - __main__ - INFO - Message received in Rynzen from c4nin3_gutz
+2026-03-25 15:19:13,851 - discord.gateway - INFO - Shard ID None has successfully RESUMED session 66a8172b7df89734823c4e3db0341aa8.
+2026-03-25 15:33:42,014 - __main__ - INFO - Message received in Rynzen from looak13_
+2026-03-25 15:33:42,015 - __main__ - INFO - Invite code found: E8tPHTpG
+2026-03-25 15:33:42,313 - __main__ - INFO - Relay content prepared
+2026-03-25 15:33:42,611 - __main__ - INFO - Relayed invite from Rynzen to Ossyra
+2026-03-25 15:33:43,576 - __main__ - INFO - Relayed invite from Rynzen to ZNE
+2026-03-25 15:33:45,207 - __main__ - INFO - Relayed invite from Rynzen to Vision
+2026-03-25 15:33:45,742 - __main__ - INFO - Relayed invite from Rynzen to DNEZ
+2026-03-25 15:33:45,742 - __main__ - INFO - Skipping source server: Rynzen
+2026-03-25 15:33:46,284 - __main__ - INFO - Relayed invite from Rynzen to Rynzen 2
+2026-03-25 15:33:46,285 - __main__ - WARNING - Channel not found in cache for Phantom, attempting to fetch...
+2026-03-25 15:33:46,285 - __main__ - WARNING - Guild not found for Phantom
+2026-03-25 15:33:46,285 - __main__ - ERROR - Could not find channel for Phantom
+2026-03-25 15:33:46,285 - __main__ - INFO - Invite relay summary: 5 successful, 1 failed
+2026-03-25 15:38:39,389 - __main__ - INFO - Message received in ZNE from iamreal_dennis
+2026-03-25 15:38:39,390 - __main__ - INFO - Invite code found: spectrehub
+2026-03-25 15:38:39,652 - __main__ - INFO - Relay content prepared
+2026-03-25 15:38:39,966 - __main__ - INFO - Relayed invite from ZNE to Ossyra
+2026-03-25 15:38:39,966 - __main__ - INFO - Skipping source server: ZNE
+2026-03-25 15:38:40,270 - __main__ - INFO - Relayed invite from ZNE to Vision
+2026-03-25 15:38:40,680 - __main__ - INFO - Relayed invite from ZNE to DNEZ
+2026-03-25 15:38:40,853 - __main__ - INFO - Relayed invite from ZNE to Rynzen
+2026-03-25 15:38:41,115 - __main__ - INFO - Relayed invite from ZNE to Rynzen 2
+2026-03-25 15:38:41,115 - __main__ - WARNING - Channel not found in cache for Phantom, attempting to fetch...
+2026-03-25 15:38:41,115 - __main__ - WARNING - Guild not found for Phantom
+2026-03-25 15:38:41,115 - __main__ - ERROR - Could not find channel for Phantom
+2026-03-25 15:38:41,115 - __main__ - INFO - Invite relay summary: 5 successful, 1 failed
+2026-03-25 15:38:58,438 - discord.app_commands.tree - ERROR - Ignoring exception in command tree
+Traceback (most recent call last):
+  File "C:\Users\Tmpea\AppData\Roaming\Python\Python314\site-packages\discord\app_commands\tree.py", line 1138, in wrapper
+    await self._call(interaction)
+  File "C:\Users\Tmpea\AppData\Roaming\Python\Python314\site-packages\discord\app_commands\tree.py", line 1270, in _call
+    command, options = self._get_app_command_options(data)
+                       ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~^^^^^^
+  File "C:\Users\Tmpea\AppData\Roaming\Python\Python314\site-packages\discord\app_commands\tree.py", line 1174, in _get_app_command_options
+    raise CommandNotFound(name, parents)
+discord.app_commands.errors.CommandNotFound: Application command 'help' not found
+2026-03-25 15:41:51,978 - __main__ - INFO - Message received in Rynzen from aeneas_lolhehe
+2026-03-25 15:41:51,979 - __main__ - INFO - Invite code found: ossyra
+2026-03-25 15:41:52,330 - __main__ - INFO - Relay content prepared
+2026-03-25 15:41:52,567 - __main__ - INFO - Relayed invite from Rynzen to Ossyra
+2026-03-25 15:41:52,888 - __main__ - INFO - Relayed invite from Rynzen to ZNE
+2026-03-25 15:41:53,128 - __main__ - INFO - Relayed invite from Rynzen to Vision
+2026-03-25 15:41:53,267 - __main__ - INFO - Relayed invite from Rynzen to DNEZ
+2026-03-25 15:41:53,267 - __main__ - INFO - Skipping source server: Rynzen
+2026-03-25 15:41:53,885 - __main__ - INFO - Relayed invite from Rynzen to Rynzen 2
+2026-03-25 15:41:53,887 - __main__ - WARNING - Channel not found in cache for Phantom, attempting to fetch...
+2026-03-25 15:41:53,888 - __main__ - WARNING - Guild not found for Phantom
+2026-03-25 15:41:53,888 - __main__ - ERROR - Could not find channel for Phantom
+2026-03-25 15:41:53,889 - __main__ - INFO - Invite relay summary: 5 successful, 1 failed
+2026-03-25 15:44:05,446 - __main__ - INFO - Message received in Ossyra from kpl_bravo.
+2026-03-25 15:44:13,268 - __main__ - INFO - Message received in Ossyra from kpl_bravo.
+2026-03-25 15:48:18,127 - __main__ - INFO - Message received in ZNE from iamreal_dennis
+2026-03-25 15:48:18,127 - __main__ - INFO - Invite code found: KRNUzVsRS
+2026-03-25 15:48:18,400 - __main__ - INFO - Relay content prepared
+2026-03-25 15:48:18,707 - __main__ - INFO - Relayed invite from ZNE to Ossyra
+2026-03-25 15:48:18,708 - __main__ - INFO - Skipping source server: ZNE
+2026-03-25 15:48:18,994 - __main__ - INFO - Relayed invite from ZNE to Vision
+2026-03-25 15:48:19,315 - __main__ - INFO - Relayed invite from ZNE to DNEZ
+2026-03-25 15:48:19,630 - __main__ - INFO - Relayed invite from ZNE to Rynzen
+2026-03-25 15:48:19,892 - __main__ - INFO - Relayed invite from ZNE to Rynzen 2
+2026-03-25 15:48:19,892 - __main__ - WARNING - Channel not found in cache for Phantom, attempting to fetch...
+2026-03-25 15:48:19,893 - __main__ - WARNING - Guild not found for Phantom
+2026-03-25 15:48:19,893 - __main__ - ERROR - Could not find channel for Phantom
+2026-03-25 15:48:19,893 - __main__ - INFO - Invite relay summary: 5 successful, 1 failed
+2026-03-25 15:48:20,043 - discord.http - WARNING - We are being rate limited. PUT https://discord.com/api/v10/channels/1486398293054459934/messages/1486451678311092224/reactions/%E2%9C%85/@me responded with 429. Retrying in 0.30 seconds.
+2026-03-25 15:49:08,672 - discord.gateway - INFO - Shard ID None has successfully RESUMED session 66a8172b7df89734823c4e3db0341aa8.
+2026-03-25 15:55:35,034 - __main__ - INFO - Message received in Rynzen from aeneas_lolhehe
+2026-03-25 15:56:15,833 - __main__ - INFO - Message received in Ossyra from jimbob01248
+2026-03-25 15:56:15,833 - __main__ - INFO - Invite code found: 6txNgXGUv
+2026-03-25 15:56:16,233 - __main__ - INFO - Relay content prepared
+2026-03-25 15:56:16,233 - __main__ - INFO - Skipping source server: Ossyra
+2026-03-25 15:56:16,624 - __main__ - INFO - Relayed invite from Ossyra to ZNE
+2026-03-25 15:56:17,000 - __main__ - INFO - Relayed invite from Ossyra to Vision
+2026-03-25 15:56:17,170 - __main__ - INFO - Relayed invite from Ossyra to DNEZ
+2026-03-25 15:56:17,350 - __main__ - INFO - Relayed invite from Ossyra to Rynzen
+2026-03-25 15:56:17,644 - __main__ - INFO - Relayed invite from Ossyra to Rynzen 2
+2026-03-25 15:56:17,644 - __main__ - WARNING - Channel not found in cache for Phantom, attempting to fetch...
+2026-03-25 15:56:17,645 - __main__ - WARNING - Guild not found for Phantom
+2026-03-25 15:56:17,645 - __main__ - ERROR - Could not find channel for Phantom
+2026-03-25 15:56:17,645 - __main__ - INFO - Invite relay summary: 5 successful, 1 failed
+2026-03-25 15:58:51,041 - __main__ - INFO - Message received in Ossyra from kpl_bravo.
+2026-03-25 16:03:00,115 - __main__ - INFO - Message received in Ossyra from kpl_bravo.
+2026-03-25 16:03:02,468 - __main__ - INFO - Message received in Ossyra from kpl_bravo.
+2026-03-25 16:03:05,891 - __main__ - INFO - Message received in Ossyra from kpl_bravo.
+2026-03-25 16:12:56,223 - __main__ - INFO - Message received in Ossyra from jimbob01248
+2026-03-25 16:16:29,922 - __main__ - INFO - Message received in DNEZ from wowie293
+2026-03-25 16:16:29,922 - __main__ - INFO - Invite code found: ossyra
+2026-03-25 16:16:30,226 - __main__ - INFO - Relay content prepared
+2026-03-25 16:16:30,463 - __main__ - INFO - Relayed invite from DNEZ to Ossyra
+2026-03-25 16:16:30,463 - __main__ - WARNING - Channel not found in cache for ZNE, attempting to fetch...
+2026-03-25 16:16:30,573 - __main__ - ERROR - Failed to fetch channel for ZNE: 404 Not Found (error code: 10003): Unknown Channel
+2026-03-25 16:16:30,573 - __main__ - ERROR - Could not find channel for ZNE
+2026-03-25 16:16:31,014 - __main__ - INFO - Relayed invite from DNEZ to Vision
+2026-03-25 16:16:31,014 - __main__ - INFO - Skipping source server: DNEZ
+2026-03-25 16:16:31,184 - __main__ - INFO - Relayed invite from DNEZ to Rynzen
+2026-03-25 16:16:31,637 - __main__ - INFO - Relayed invite from DNEZ to Rynzen 2
+2026-03-25 16:16:31,637 - __main__ - WARNING - Channel not found in cache for Phantom, attempting to fetch...
+2026-03-25 16:16:31,637 - __main__ - WARNING - Guild not found for Phantom
+2026-03-25 16:16:31,637 - __main__ - ERROR - Could not find channel for Phantom
+2026-03-25 16:16:31,637 - __main__ - INFO - Invite relay summary: 4 successful, 2 failed
+2026-03-25 16:16:31,792 - discord.http - WARNING - We are being rate limited. PUT https://discord.com/api/v10/channels/1486377751127523380/messages/1486458778512527483/reactions/%E2%9C%85/@me responded with 429. Retrying in 0.30 seconds.
+2026-03-25 16:16:57,726 - __main__ - INFO - Message received in Rynzen from wowie293
+2026-03-25 16:17:35,955 - __main__ - INFO - Message received in Ossyra from wowie293
+2026-03-25 16:24:15,775 - __main__ - INFO - Message received in Rynzen from 1o4f
+2026-03-25 16:46:29,698 - __main__ - INFO - Message received in Ossyra from mathysback2k26
+2026-03-25 16:46:29,699 - __main__ - INFO - Invite code found: 3ZrUe3EC
+2026-03-25 16:46:29,962 - __main__ - INFO - Relay content prepared
+2026-03-25 16:46:29,962 - __main__ - INFO - Skipping source server: Ossyra
+2026-03-25 16:46:29,963 - __main__ - WARNING - Channel not found in cache for ZNE, attempting to fetch...
+2026-03-25 16:46:30,167 - __main__ - ERROR - Failed to fetch channel for ZNE: 404 Not Found (error code: 10003): Unknown Channel
+2026-03-25 16:46:30,167 - __main__ - ERROR - Could not find channel for ZNE
+2026-03-25 16:46:30,435 - __main__ - INFO - Relayed invite from Ossyra to Vision
+2026-03-25 16:46:30,674 - __main__ - INFO - Relayed invite from Ossyra to DNEZ
+2026-03-25 16:46:30,888 - __main__ - INFO - Relayed invite from Ossyra to Rynzen
+2026-03-25 16:46:31,157 - __main__ - INFO - Relayed invite from Ossyra to Rynzen 2
+2026-03-25 16:46:31,157 - __main__ - WARNING - Channel not found in cache for Phantom, attempting to fetch...
+2026-03-25 16:46:31,157 - __main__ - WARNING - Guild not found for Phantom
+2026-03-25 16:46:31,157 - __main__ - ERROR - Could not find channel for Phantom
+2026-03-25 16:46:31,157 - __main__ - INFO - Invite relay summary: 4 successful, 2 failed
